@@ -2,10 +2,18 @@
 
 اپ یادگیری ژاپنی «مرور ژاپنی» (واژه‌نامهٔ دولینگو + دورهٔ صوتی نصرت) به‌صورت یک اپ اندروید واقعی (APK) و یک نسخهٔ وب، با رابط کاربری تازه و **به‌روزرسانی خودکار شبانهٔ درس‌ها بدون نصب دوبارهٔ اپ**.
 
-- 🌐 صفحهٔ دانلود (GitHub Pages): `https://homayoundehghan1356-art.github.io/nihongo-srs/`
-- 📱 آخرین APK (Release): `https://github.com/homayoundehghan1356-art/nihongo-srs/releases/latest`
-- 🔄 فایل به‌روزرسانی محتوا: `https://homayoundehghan1356-art.github.io/nihongo-srs/content/manifest.json`
-- 🖥 نسخهٔ وب: `https://homayoundehghan1356-art.github.io/nihongo-srs/content/`
+- 📱 **آخرین APK (Release):** `https://github.com/homayoundehghan1356-art/nihingo-srs/releases/latest` → فایل `nihongo-srs.apk`
+- 📦 همین فایل داخل مخزن: `docs/apk/nihongo-srs.apk`
+- 🔄 **فایل به‌روزرسانی محتوا (زنده):**
+  - آدرس اصلی (وقتی نام مخزن `nihongo-srs` شود و Pages فعال باشد): `https://homayoundehghan1356-art.github.io/nihongo-srs/content/manifest.json`
+  - آدرس فعلی مخزن (Pages): `https://homayoundehghan1356-art.github.io/nihingo-srs/content/manifest.json`
+  - آدرس خام که همین حالا کار می‌کند: `https://raw.githubusercontent.com/homayoundehghan1356-art/nihingo-srs/main/docs/content/manifest.json`
+- 🖥 نسخهٔ وب (بعد از فعال‌شدن Pages): `https://homayoundehghan1356-art.github.io/nihingo-srs/content/`
+- 🌐 صفحهٔ دانلود (بعد از فعال‌شدن Pages): `https://homayoundehghan1356-art.github.io/nihingo-srs/`
+
+> **وضعیت فعلی مخزن:** نام مخزن فعلاً `nihingo-srs` است و GitHub Pages هنوز فعال نشده؛ اپ هر سه آدرس بالا را به‌ترتیب امتحان می‌کند و الان از آدرس خام (raw) به‌روزرسانی می‌گیرد. برای فعال‌کردن Pages: مخزن → Settings → Pages → Source: «Deploy from a branch» → Branch: `main` / پوشهٔ `/docs` → Save.
+>
+> فایل workflow آماده در `ci/build-apk.yml` است؛ چون اتصال Pickle مجوز `workflows` ندارد، این فایل به `.github/workflows/` هل نشد. برای ساخت خودکار APK با Actions، در GitHub وارد مخزن شو → Add file → Create new file → مسیر `.github/workflows/build-apk.yml` → محتوای `ci/build-apk.yml` را بچسبان → Commit.
 
 ---
 
@@ -80,7 +88,7 @@ GitHub Actions: APK تازه می‌سازد + docs/ را روی GitHub Pages م
 
 - آدرس سرور در یک خط ثابت داخل `docs/content/index.html` است:
   `var CONTENT_MANIFEST_URL = 'https://homayoundehghan1356-art.github.io/nihongo-srs/content/manifest.json';`
-- یک آدرس پشتیبان هم کنارش هست (`CONTENT_MANIFEST_FALLBACK_URL` با نام مخزن `nihingo-srs`) که اگر آدرس اصلی در دسترس نبود خودکار امتحان می‌شود؛ وقتی نام مخزن `nihongo-srs` باشد آدرس اصلی کار می‌کند و این خط اضافه بی‌ضرر است.
+- دو آدرس پشتیبان هم کنارش هست: `CONTENT_MANIFEST_FALLBACK_URL` (همین مخزن فعلی با نام `nihingo-srs`) و `CONTENT_MANIFEST_RAW_URL` (فایل خام مخزن که حتی قبل از فعال‌شدن GitHub Pages کار می‌کند)؛ اگر آدرس اصلی در دسترس نبود خودکار امتحان می‌شوند و وقتی مخزن `nihongo-srs` شود، آدرس اصلی کار می‌کند.
 - اگر روزی نام کاربری یا مخزن عوض شد، فقط همین یک خط را تغییر بده (اسکریپت `publish_content.py` لازم نیست عوض شود).
 - اپ بدون اینترنت هم کامل کار می‌کند؛ اگر دانلود ناموفق باشد بی‌صدا نسخهٔ آفلاین را ادامه می‌دهد.
 - در `manifest.json` این فیلدها هست: `version`، `updatedAt`، `changelog`، `wordsUrl`، `audioMapUrl`، `audioUrl`، `nosratLessonsUrl`، `lessons[]` (شماره، عنوان، فایل mp3، مدت، حجم)، `sizes`، `fingerprints` و `counts`.
@@ -118,7 +126,7 @@ git push
 
 ### گرفتن APK
 
-- ساده‌ترین راه: صفحهٔ Releases → `https://github.com/homayoundehghan1356-art/nihongo-srs/releases/latest` → فایل `nihongo-srs.apk` را دانلود کن.
+- ساده‌ترین راه: صفحهٔ Releases → `https://github.com/homayoundehghan1356-art/nihingo-srs/releases/latest` → فایل `nihongo-srs.apk` را دانلود کن.
 - یا از تب Actions → آخرین اجرا → بخش Artifacts → `nihongo-srs-debug-apk`.
 
 APK دیباگ با کلید دیباگ اندروید امضا شده و روی هر گوشی اندرویدی (اندروید ۷ به بالا) مستقیم نصب می‌شود («نصب از منابع ناشناس» را در گوشی اجازه بده).

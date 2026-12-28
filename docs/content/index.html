@@ -2864,6 +2864,8 @@ h1, h2, h3, p { margin-top: 0; }
   /* آدرس پشتیبان: اگر مخزن با نام قدیمی (nihingo-srs) در دسترس باشد از این استفاده می‌شود؛
      وقتی نام مخزن درست شود، خودِ آدرس بالا کار می‌کند و این خط می‌تواند بماند یا حذف شود. */
   var CONTENT_MANIFEST_FALLBACK_URL = 'https://homayoundehghan1356-art.github.io/nihingo-srs/content/manifest.json';
+  /* آدرس سوم: فایل خام مخزن روی GitHub (حتی اگر GitHub Pages هنوز فعال نشده باشد کار می‌کند) */
+  var CONTENT_MANIFEST_RAW_URL = 'https://raw.githubusercontent.com/homayoundehghan1356-art/nihingo-srs/main/docs/content/manifest.json';
   var OTA_CACHE = 'nihongo-content-v1';
   var OTA_META_KEY = 'ota_meta';
   var OTA_LAST_CHECK_KEY = 'ota_last_check';
@@ -2986,7 +2988,8 @@ h1, h2, h3, p { margin-top: 0; }
       self.checking = true;
       if (manual) { self.setBusy(true); self.setStatus('', 'در حال بررسی درس‌های تازه…'); }
       var bases = [CONTENT_MANIFEST_URL];
-      if (CONTENT_MANIFEST_FALLBACK_URL && CONTENT_MANIFEST_FALLBACK_URL !== CONTENT_MANIFEST_URL) bases.push(CONTENT_MANIFEST_FALLBACK_URL);
+      if (CONTENT_MANIFEST_FALLBACK_URL && bases.indexOf(CONTENT_MANIFEST_FALLBACK_URL) < 0) bases.push(CONTENT_MANIFEST_FALLBACK_URL);
+      if (CONTENT_MANIFEST_RAW_URL && bases.indexOf(CONTENT_MANIFEST_RAW_URL) < 0) bases.push(CONTENT_MANIFEST_RAW_URL);
       function tryFetchManifest(i) {
         var base = bases[i];
         var bust = (base.indexOf('?') >= 0 ? '&' : '?') + 't=' + Date.now();

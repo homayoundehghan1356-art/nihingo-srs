@@ -1,0 +1,99 @@
+name: Build APK & Deploy Content
+
+# هر بار که چیزی به main هل داده شود (یا دستی از تب Actions):
+#   ۱) APK دیباگ ساخته و به‌عنوان artifact آپلود می‌شود
+#   ۲) همان APK در Releases با تگ «apk-latest» گذاشته می‌شود تا لینک مستقیم برای دوستان باشد
+#   ۳) پوشهٔ docs/ (شامل content/manifest.json و فایل‌های درس‌ها) روی GitHub Pages منتشر می‌شود
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: nihongo-srs-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-apk:
+    name: ساخت APK
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Make gradlew executable
+        working-directory: nihongo-apk
+        run: chmod +x ./gradlew
+
+      - name: Build debug APK
+        working-directory: nihongo-apk
+        run: ./gradlew assembleDebug --no-daemon --stacktrace
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: nihongo-srs-debug-apk
+          path: nihongo-apk/app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error
+          retention-days: 90
+
+      - name: Copy APK with a friendly name
+        run: cp nihongo-apk/app/build/outputs/apk/debug/app-debug.apk nihongo-srs.apk
+
+      - name: Publish / update GitHub Release with the APK
+        if: github.ref == 'refs/heads/main'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: apk-latest
+          name: «مرور ژاپنی» — آخرین نسخهٔ APK
+          body: |
+            نسخهٔ نصب‌شدنی اپ «مرور ژاپنی» (واژه‌نامهٔ دولینگو + دورهٔ صوتی نصرت).
+
+            **دانلود:** فایل `nihongo-srs.apk` زیر را روی گوشی اندروید بگیر و نصب کن.
+            اپ کامل آفلاین کار می‌کند و هر بار که اینترنت باشد درس‌ها و لغت‌های تازه را خودکار می‌گیرد.
+
+            - محتوای آنلاین: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/content/
+            - به‌روزرسانی محتوا: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/content/manifest.json
+          files: nihongo-srs.apk
+          make_latest: 'true'
+
+  deploy-pages:
+    name: انتشار محتوا در GitHub Pages
+    needs: build-apk
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - name: Upload docs/ as Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
