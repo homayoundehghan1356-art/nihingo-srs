@@ -1,4 +1,4 @@
-version=1
-updatedAt=2026-12-28T12:38:54+03:30
+version=2
+updatedAt=2026-12-28T13:03:19+03:30
 words=208
 lessons=8
