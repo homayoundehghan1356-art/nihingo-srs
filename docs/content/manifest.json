@@ -1,0 +1,116 @@
+{
+  "name": "مرور ژاپنی",
+  "version": 1,
+  "updatedAt": "2026-12-28T12:38:54+03:30",
+  "changelog": "انتشار محتوا: 208 لغت، 208 برش صدا، 8 درس نصرت (38 دقیقه صوت) — 15 فایل به‌روز شد",
+  "baseUrl": "content/",
+  "wordsUrl": "words.js",
+  "audioMapUrl": "audio-map.js",
+  "audioUrl": "audio.mp3",
+  "nosratLessonsUrl": "nosrat-lessons.js",
+  "lessons": [
+    {
+      "n": 1,
+      "title": "سلام و تشکر",
+      "file": "nosrat-01.mp3",
+      "durationSec": 274.28,
+      "size": 823268
+    },
+    {
+      "n": 2,
+      "title": "بله، نه و ببخشید",
+      "file": "nosrat-02.mp3",
+      "durationSec": 269.68,
+      "size": 809444
+    },
+    {
+      "n": 3,
+      "title": "آشنایی کوتاه",
+      "file": "nosrat-03.mp3",
+      "durationSec": 303.88,
+      "size": 912044
+    },
+    {
+      "n": 4,
+      "title": "کافه (نوشیدنی)",
+      "file": "nosrat-04.mp3",
+      "durationSec": 276.79,
+      "size": 830756
+    },
+    {
+      "n": 5,
+      "title": "طعم و انتخاب",
+      "file": "nosrat-05.mp3",
+      "durationSec": 280.4,
+      "size": 841628
+    },
+    {
+      "n": 6,
+      "title": "کارهای روزانه ۱",
+      "file": "nosrat-06.mp3",
+      "durationSec": 279.06,
+      "size": 837596
+    },
+    {
+      "n": 7,
+      "title": "مسیر و رفت‌وآمد",
+      "file": "nosrat-07.mp3",
+      "durationSec": 265.58,
+      "size": 797132
+    },
+    {
+      "n": 8,
+      "title": "خانه و مرور ترکیبی",
+      "file": "nosrat-08.mp3",
+      "durationSec": 335.51,
+      "size": 1006940
+    }
+  ],
+  "fonts": [
+    "Vazirmatn-Bold.ttf",
+    "Vazirmatn-Medium.ttf",
+    "Vazirmatn-Regular.ttf"
+  ],
+  "sizes": {
+    "words.js": 37255,
+    "audio-map.js": 7259,
+    "audio.mp3": 1453676,
+    "nosrat-lessons.js": 138380,
+    "Vazirmatn-Bold.ttf": 123036,
+    "Vazirmatn-Medium.ttf": 122656,
+    "Vazirmatn-Regular.ttf": 122752,
+    "nosrat-01.mp3": 823268,
+    "nosrat-02.mp3": 809444,
+    "nosrat-03.mp3": 912044,
+    "nosrat-04.mp3": 830756,
+    "nosrat-05.mp3": 841628,
+    "nosrat-06.mp3": 837596,
+    "nosrat-07.mp3": 797132,
+    "nosrat-08.mp3": 1006940
+  },
+  "fingerprints": {
+    "words.js": "da992c50160f",
+    "audio-map.js": "e5c13ad4f7df",
+    "audio.mp3": "49c30687ecb7",
+    "nosrat-lessons.js": "bcda54af1dd0",
+    "Vazirmatn-Bold.ttf": "f635fdbea28f",
+    "Vazirmatn-Medium.ttf": "b986623e4dde",
+    "Vazirmatn-Regular.ttf": "b69fd4c680b8",
+    "nosrat-01.mp3": "d7f6d8b0ee94",
+    "nosrat-02.mp3": "df859c4d3fe0",
+    "nosrat-03.mp3": "73a6b1aa2f0c",
+    "nosrat-04.mp3": "1df6a57f8b36",
+    "nosrat-05.mp3": "9e43bef5bbd6",
+    "nosrat-06.mp3": "752121d87ebc",
+    "nosrat-07.mp3": "3f66da1b0f0b",
+    "nosrat-08.mp3": "f41d8b6620a8"
+  },
+  "counts": {
+    "words": 208,
+    "audioClips": 208,
+    "lessons": 8,
+    "lessonAudioFiles": 8,
+    "totalDurationSec": 2285.2,
+    "totalSizeKB": 8656.1
+  }
+}

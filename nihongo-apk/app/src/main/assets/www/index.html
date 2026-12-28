@@ -1,0 +1,3180 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F5F1E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0D1218" media="(prefers-color-scheme: dark)">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>مرور ژاپنی</title>
+<style>
+/* ==========================================================================
+   مرور ژاپنی — طراحی تازه (نسخهٔ ۲)
+   زبان بصری: «کاغذ واتامی + مرکب نیلی»؛ پس‌زمینهٔ گرم و آرام، کارت‌های شیشه‌ای
+   و برجسته، لهجهٔ شنگرفی، نوار پیشرفت لایتنر، پخش‌کنندهٔ صوتی شبیه اپ‌های موسیقی.
+   ========================================================================== */
+@font-face { font-family: "Vazirmatn"; src: url("Vazirmatn-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Vazirmatn"; src: url("Vazirmatn-Medium.ttf") format("truetype"); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "Vazirmatn"; src: url("Vazirmatn-Bold.ttf") format("truetype"); font-weight: 700; font-style: normal; font-display: swap; }
+
+:root {
+  color-scheme: light dark;
+  --font-fa: "Vazirmatn", system-ui, "Segoe UI", Tahoma, sans-serif;
+  --font-latin: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-serif: Georgia, "Times New Roman", serif;
+  --font-jp: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", "Noto Serif CJK JP", "Noto Serif CJK KR", serif;
+  --font-jp-ui: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Noto Sans JP", "Noto Sans CJK JP", "Noto Sans CJK KR", sans-serif;
+
+  --bg: #F5F1E8;
+  --bg-2: #EBE4D6;
+  --bg-glow-1: rgba(46, 108, 160, .11);
+  --bg-glow-2: rgba(185, 58, 42, .07);
+  --surface: #FFFFFF;
+  --surface-2: #F4EFE5;
+  --surface-3: #E9E2D4;
+  --ink: #1A1E23;
+  --ink-2: #4B545E;
+  --ink-3: #626C77;
+  --line: rgba(26, 30, 35, .12);
+  --line-2: rgba(26, 30, 35, .07);
+  --primary: #1F4E79;
+  --primary-2: #2F6FA6;
+  --primary-ink: #FFFFFF;
+  --primary-soft: #E1ECF7;
+  --accent: #B93A2A;
+  --accent-2: #C9683C;
+  --accent-ink: #FFFFFF;
+  --accent-soft: #F8E1DA;
+  --ok: #1C7350;
+  --ok-ink: #FFFFFF;
+  --ok-soft: #DDEFE5;
+  --gold: #83600F;
+  --gold-soft: #F5E8C8;
+  --shadow-sm: 0 1px 2px rgba(40, 30, 10, .05), 0 4px 14px rgba(40, 30, 10, .07);
+  --shadow-lg: 0 18px 40px -14px rgba(40, 30, 10, .24), 0 4px 12px rgba(40, 30, 10, .07);
+  --ring: 0 0 0 3px color-mix(in srgb, var(--primary-2) 45%, transparent);
+  --hero-from: #1F4E79;
+  --hero-to: #2F6FA6;
+  --hero-ink: #FFFFFF;
+
+  /* نام‌های قدیمی که کد آمار برای رنگ میله‌ها صدا می‌زند */
+  --shu: var(--accent);
+  --shu-2: var(--accent-2);
+  --aizome: var(--primary);
+  --aizome-2: var(--primary-2);
+  --aizome-3: var(--ok);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #0D1218;
+    --bg-2: #0A0E13;
+    --bg-glow-1: rgba(127, 179, 236, .10);
+    --bg-glow-2: rgba(240, 126, 107, .07);
+    --surface: #161D26;
+    --surface-2: #1D2632;
+    --surface-3: #273343;
+    --ink: #EFEBE2;
+    --ink-2: #B4BEC9;
+    --ink-3: #919DA9;
+    --line: rgba(239, 235, 226, .14);
+    --line-2: rgba(239, 235, 226, .08);
+    --primary: #7FB3EC;
+    --primary-2: #9AC5F2;
+    --primary-ink: #0B1520;
+    --primary-soft: #1A2B40;
+    --accent: #F07E6B;
+    --accent-2: #F29A72;
+    --accent-ink: #1A0E0C;
+    --accent-soft: #3A211D;
+    --ok: #63C99A;
+    --ok-ink: #06140D;
+    --ok-soft: #143326;
+    --gold: #DFB45C;
+    --gold-soft: #382E18;
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, .4), 0 6px 18px rgba(0, 0, 0, .35);
+    --shadow-lg: 0 22px 48px -14px rgba(0, 0, 0, .7), 0 4px 14px rgba(0, 0, 0, .4);
+    --hero-from: #183A5E;
+    --hero-to: #23527C;
+    --hero-ink: #F4F7FB;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0D1218;
+  --bg-2: #0A0E13;
+  --bg-glow-1: rgba(127, 179, 236, .10);
+  --bg-glow-2: rgba(240, 126, 107, .07);
+  --surface: #161D26;
+  --surface-2: #1D2632;
+  --surface-3: #273343;
+  --ink: #EFEBE2;
+  --ink-2: #B4BEC9;
+  --ink-3: #919DA9;
+  --line: rgba(239, 235, 226, .14);
+  --line-2: rgba(239, 235, 226, .08);
+  --primary: #7FB3EC;
+  --primary-2: #9AC5F2;
+  --primary-ink: #0B1520;
+  --primary-soft: #1A2B40;
+  --accent: #F07E6B;
+  --accent-2: #F29A72;
+  --accent-ink: #1A0E0C;
+  --accent-soft: #3A211D;
+  --ok: #63C99A;
+  --ok-ink: #06140D;
+  --ok-soft: #143326;
+  --gold: #DFB45C;
+  --gold-soft: #382E18;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, .4), 0 6px 18px rgba(0, 0, 0, .35);
+  --shadow-lg: 0 22px 48px -14px rgba(0, 0, 0, .7), 0 4px 14px rgba(0, 0, 0, .4);
+  --hero-from: #183A5E;
+  --hero-to: #23527C;
+  --hero-ink: #F4F7FB;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  font-family: var(--font-fa);
+  color: var(--ink);
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(1100px 520px at 85% -6%, var(--bg-glow-1), transparent 62%),
+    radial-gradient(900px 460px at 5% 10%, var(--bg-glow-2), transparent 60%);
+  background-attachment: fixed;
+  min-height: 100vh;
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible, input:focus-visible { outline: none; box-shadow: var(--ring); }
+[hidden] { display: none !important; }
+h1, h2, h3, p { margin-top: 0; }
+
+.app { min-height: 100vh; padding-bottom: calc(100px + env(safe-area-inset-bottom)); }
+
+/* ---------- top bar ---------- */
+.masthead {
+  position: sticky; top: 0; z-index: 30;
+  padding-top: env(safe-area-inset-top);
+  background: var(--bg);
+  background: color-mix(in srgb, var(--bg) 80%, transparent);
+  -webkit-backdrop-filter: saturate(160%) blur(18px);
+  backdrop-filter: saturate(160%) blur(18px);
+  border-bottom: 1px solid var(--line-2);
+}
+.masthead-inner {
+  max-width: 1040px; margin: 0 auto;
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  padding: 10px 16px;
+}
+.brand { display: flex; align-items: center; gap: 11px; min-width: 0; }
+.brand-mark {
+  width: 42px; height: 42px; flex: none; position: relative;
+  display: grid; place-items: center;
+  border-radius: 13px; color: var(--primary-ink);
+  background: linear-gradient(145deg, var(--primary-2), var(--primary));
+  font-family: var(--font-jp); font-size: 22px; font-weight: 700; line-height: 1;
+  box-shadow: 0 8px 18px -8px color-mix(in srgb, var(--primary) 80%, transparent), inset 0 1px 0 rgba(255, 255, 255, .3);
+}
+.brand-mark::after { content: ""; position: absolute; inset: 3px; border-radius: 10px; border: 1px solid rgba(255, 255, 255, .22); pointer-events: none; }
+:root[data-theme="dark"] .brand-mark::after, :root:not([data-theme="light"]) .brand-mark::after { border-color: rgba(0, 0, 0, .18); }
+.brand-text { min-width: 0; }
+.brand h1 { margin: 0; font-size: 17.5px; font-weight: 700; line-height: 1.35; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.brand-sub { margin: 0; font-size: 11.5px; color: var(--ink-2); font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.head-actions { display: flex; align-items: center; gap: 7px; flex: none; }
+.icon-btn {
+  width: 40px; height: 40px; border-radius: 50%; flex: none; padding: 0;
+  display: grid; place-items: center;
+  border: 1px solid var(--line); background: var(--surface); color: var(--ink-2);
+  box-shadow: var(--shadow-sm); transition: transform .12s, background .15s, color .15s;
+}
+.icon-btn:active { transform: scale(.92); }
+.icon-btn svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.theme-btn .i-sun { display: none; }
+.theme-btn[data-mode="dark"] .i-sun { display: block; }
+.theme-btn[data-mode="dark"] .i-moon { display: none; }
+.head-chip {
+  flex: none; display: inline-flex; align-items: center; gap: 6px;
+  min-height: 36px; padding: 5px 12px; border-radius: 999px;
+  background: var(--accent-soft); color: var(--accent);
+  font-size: 12.5px; font-weight: 700; white-space: nowrap;
+}
+.head-chip .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); display: inline-block; box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 22%, transparent); }
+
+/* ---------- update banner ---------- */
+.update-banner {
+  position: fixed; z-index: 35; top: calc(68px + env(safe-area-inset-top)); left: 50%;
+  transform: translateX(-50%); width: min(94vw, 560px);
+  display: flex; align-items: center; gap: 8px;
+  padding: 10px 10px 10px 12px; border-radius: 18px;
+  background: var(--surface); border: 1px solid var(--line);
+  box-shadow: var(--shadow-lg);
+  animation: bannerIn .35s cubic-bezier(.2, .8, .2, 1);
+}
+@keyframes bannerIn { from { opacity: 0; transform: translate(-50%, -12px); } to { opacity: 1; transform: translate(-50%, 0); } }
+.ub-icon { font-size: 18px; flex: none; }
+.ub-text { flex: 1; min-width: 0; font-size: 12.5px; font-weight: 600; line-height: 1.6; }
+.ub-btn {
+  flex: none; min-height: 36px; padding: 4px 12px; border-radius: 999px; border: none;
+  background: var(--primary); color: var(--primary-ink); font-size: 12px; font-weight: 700;
+}
+.ub-close { flex: none; width: 34px; height: 34px; border-radius: 50%; border: none; background: transparent; color: var(--ink-2); font-size: 20px; line-height: 1; }
+
+/* ---------- panels ---------- */
+.panels { max-width: 1040px; margin: 0 auto; padding: 14px 14px 0; }
+.panel { min-width: 0; }
+.panel:not([hidden]) { animation: panelIn .3s cubic-bezier(.2, .7, .2, 1); }
+@keyframes panelIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
+/* ---------- Leitner card & 5-box rail ---------- */
+.leitner-card {
+  max-width: 640px; margin: 0 auto 12px; padding: 12px 11px 10px;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 22px;
+  box-shadow: var(--shadow-sm);
+}
+.leitner-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; padding: 0 4px 8px; }
+.leitner-title { font-size: 13px; font-weight: 700; letter-spacing: .01em; }
+.leitner-sub { font-size: 11px; font-weight: 600; color: var(--ink-3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.leitner-rail { display: flex; gap: 2px; height: 9px; margin: 0 2px 10px; border-radius: 99px; overflow: hidden; background: var(--surface-2); }
+.leitner-rail span { height: 100%; border-radius: 99px; transition: width .55s cubic-bezier(.2, .7, .2, 1); }
+.lr-new { background: var(--gold); }
+.lr-1 { background: var(--accent); }
+.lr-2 { background: var(--accent-2); }
+.lr-3 { background: var(--primary-2); }
+.lr-4 { background: var(--primary); }
+.lr-5 { background: var(--ok); }
+.box-strip { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 5px; }
+.box-tile {
+  position: relative; overflow: hidden; min-width: 0; min-height: 64px; padding: 6px 1px 8px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px;
+  border: 1.5px solid var(--line); border-radius: 14px;
+  background: var(--surface-2); color: var(--ink);
+  transition: background .18s, border-color .18s, color .18s, transform .12s, box-shadow .18s;
+}
+.box-tile:active { transform: scale(.95); }
+.box-tile .bt-meter { position: absolute; bottom: 0; right: 0; height: 3px; width: var(--p, 0%); background: currentColor; opacity: .7; border-radius: 0 99px 99px 0; transition: width .5s ease; }
+.box-tile.on {
+  background: linear-gradient(160deg, var(--primary-2), var(--primary));
+  border-color: transparent; color: var(--primary-ink);
+  box-shadow: 0 10px 20px -10px color-mix(in srgb, var(--primary) 80%, transparent);
+}
+.box-tile.on .bt-meter { opacity: .85; }
+.box-tile.on .bt-days { color: var(--primary-ink); opacity: .85; }
+.bt-name { display: inline-flex; align-items: center; gap: 3px; font-size: clamp(9.5px, 2.8vw, 11.5px); font-weight: 700; line-height: 1.45; white-space: nowrap; }
+.bt-dot { width: 6px; height: 6px; border-radius: 50%; flex: none; }
+.bt-count { font-size: clamp(15px, 4.8vw, 19px); font-weight: 700; line-height: 1.2; }
+.bt-days { font-size: clamp(8.5px, 2.5vw, 10.5px); font-weight: 600; color: var(--ink-3); line-height: 1.35; white-space: nowrap; }
+.box-tile[data-box="today"] .bt-dot { background: var(--gold); }
+.box-tile[data-box="1"] .bt-dot { background: var(--accent); }
+.box-tile[data-box="2"] .bt-dot { background: var(--accent-2); }
+.box-tile[data-box="3"] .bt-dot { background: var(--primary-2); }
+.box-tile[data-box="4"] .bt-dot { background: var(--primary); }
+.box-tile[data-box="5"] .bt-dot { background: var(--ok); }
+.box-tile.on .bt-dot { background: var(--primary-ink); }
+
+/* ---------- study toolbar ---------- */
+.study-tools { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; max-width: 640px; margin: 0 auto 10px; }
+.toggles { display: inline-flex; gap: 3px; padding: 4px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--line-2); }
+.tg {
+  min-height: 40px; padding: 6px 13px; border-radius: 999px; border: none;
+  background: transparent; color: var(--ink-2); font-size: 12.5px; font-weight: 600;
+  transition: background .16s, color .16s, box-shadow .16s, transform .1s;
+}
+.tg.on { background: var(--surface); color: var(--primary); font-weight: 700; box-shadow: 0 2px 8px rgba(0, 0, 0, .10), 0 0 0 1px var(--line-2); }
+.tg:active { transform: scale(.95); }
+.today-pill {
+  min-height: 36px; display: inline-flex; align-items: center; gap: 6px;
+  padding: 5px 12px; border-radius: 999px;
+  background: var(--surface); border: 1px solid var(--line);
+  font-size: 12px; font-weight: 600; color: var(--ink-2); white-space: nowrap;
+}
+.study-progress-row { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; max-width: 640px; margin-inline: auto; }
+.progress { flex: 1; height: 8px; border-radius: 99px; background: var(--surface-3); overflow: hidden; }
+.progress .bar { height: 100%; width: 0%; border-radius: 99px; background: linear-gradient(90deg, var(--accent), var(--primary)); transition: width .4s cubic-bezier(.2, .7, .2, 1); }
+.progress-txt { font-size: 12px; color: var(--ink-2); font-weight: 600; white-space: nowrap; }
+
+/* ---------- the study flashcard ---------- */
+.deck-wrap { max-width: 640px; margin: 0 auto; position: relative; padding-top: 10px; }
+.deck-wrap::before {
+  content: ""; position: absolute; top: 0; left: 24px; right: 24px; height: 72px;
+  border-radius: 26px 26px 0 0; background: var(--surface-2);
+  border: 1px solid var(--line-2); border-bottom: none;
+}
+.study-card {
+  position: relative; z-index: 1; overflow: hidden; cursor: pointer; user-select: none;
+  background: var(--surface);
+  background: linear-gradient(180deg, var(--surface) 0%, var(--surface) 74%, color-mix(in srgb, var(--surface) 90%, var(--primary) 10%) 100%);
+  border: 1px solid var(--line); border-radius: 28px;
+  min-height: 348px; padding: 16px 20px 14px;
+  display: flex; flex-direction: column;
+  box-shadow: var(--shadow-lg);
+  transition: transform .14s ease, box-shadow .2s ease;
+}
+.study-card::after { content: ""; position: absolute; inset: 7px; border: 1px solid var(--line-2); border-radius: 22px; pointer-events: none; }
+.study-card:active { transform: scale(.992); }
+.study-card.flip-in { animation: cardIn .28s cubic-bezier(.2, .7, .2, 1); }
+@keyframes cardIn { from { opacity: .25; transform: translateY(10px) scale(.98); } to { opacity: 1; transform: none; } }
+@media (hover: hover) and (pointer: fine) {
+  .study-card:hover { transform: translateY(-2px); box-shadow: 0 24px 48px -16px rgba(40, 30, 10, .3), 0 6px 14px rgba(40, 30, 10, .08); }
+}
+.card-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; position: relative; z-index: 1; }
+.chips-mini { display: flex; gap: 6px; flex-wrap: wrap; }
+.chip { display: inline-flex; align-items: center; min-height: 28px; padding: 2px 11px; border-radius: 999px; font-size: 11.5px; font-weight: 700; }
+.chip.cat { background: var(--primary-soft); color: var(--primary); }
+.chip.box { background: var(--accent-soft); color: var(--accent); }
+.star-btn {
+  width: 44px; height: 44px; flex: none; border: none; border-radius: 50%;
+  background: transparent; color: var(--gold); display: grid; place-items: center; padding: 0;
+  transition: transform .12s, background .15s;
+}
+.star-btn:active { background: var(--gold-soft); transform: scale(.9); }
+.card-center {
+  flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 9px; text-align: center; padding: 12px 4px 6px; position: relative; z-index: 1; min-width: 0;
+}
+.spell-big {
+  font-family: var(--font-latin); font-weight: 800; line-height: 1.12; letter-spacing: .005em;
+  font-size: clamp(30px, 9vw, 56px); color: var(--ink);
+  direction: ltr; unicode-bidi: isolate; overflow-wrap: anywhere; max-width: 100%;
+}
+.spell-mid {
+  font-family: var(--font-latin); font-weight: 800; line-height: 1.2; letter-spacing: .005em;
+  font-size: clamp(24px, 7vw, 38px); color: var(--ink);
+  direction: ltr; unicode-bidi: isolate; overflow-wrap: anywhere; max-width: 100%;
+}
+.romaji-plain {
+  font-family: var(--font-latin); font-weight: 500; font-size: 15.5px; line-height: 1.4;
+  color: var(--ink-2); direction: ltr; unicode-bidi: isolate; letter-spacing: .01em;
+  overflow-wrap: anywhere; max-width: 100%;
+}
+.jp-big { font-family: var(--font-jp); font-weight: 600; line-height: 1.25; font-size: clamp(40px, 12vw, 70px); letter-spacing: .01em; word-break: break-word; max-width: 100%; }
+.jp-mid { font-family: var(--font-jp); font-weight: 600; font-size: clamp(22px, 6.4vw, 32px); line-height: 1.3; direction: ltr; unicode-bidi: isolate; }
+.jp-subtle { font-family: var(--font-jp); font-size: 15px; line-height: 1.4; color: var(--ink-3); direction: ltr; unicode-bidi: isolate; }
+.kana-line { font-family: var(--font-jp-ui); font-size: 17px; color: var(--ink-2); letter-spacing: .02em; direction: ltr; unicode-bidi: isolate; }
+.kana-subtle { font-family: var(--font-jp-ui); font-size: 12.5px; color: var(--ink-3); direction: ltr; unicode-bidi: isolate; }
+.romaji-line { font-family: var(--font-latin); font-size: 15px; color: var(--ink-2); direction: ltr; unicode-bidi: isolate; }
+.back-jp-row { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; justify-content: center; }
+.spell-inline { font-family: var(--font-latin); font-weight: 700; direction: ltr; unicode-bidi: isolate; }
+.rule { width: 44px; height: 3px; border-radius: 2px; background: var(--accent); opacity: .9; margin: 5px 0; }
+.fa-meaning { font-size: clamp(24px, 7vw, 34px); font-weight: 700; line-height: 1.5; }
+.en-line { font-family: var(--font-serif); font-size: 15px; color: var(--ink-2); direction: ltr; font-style: italic; }
+.audio-row { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; margin-top: 6px; }
+.audio-btn {
+  min-height: 44px; padding: 8px 15px; border-radius: 999px;
+  border: 1.5px solid var(--line); background: var(--surface-2); color: var(--ink);
+  font-size: 13px; font-weight: 600; display: inline-flex; align-items: center; gap: 6px;
+  transition: transform .1s, background .15s, border-color .15s;
+}
+.audio-btn.slow { color: var(--primary); border-color: color-mix(in srgb, var(--primary) 30%, transparent); }
+.audio-btn:active { transform: scale(.96); background: var(--primary-soft); }
+.card-hint { text-align: center; font-size: 12px; color: var(--ink-3); font-weight: 500; padding-top: 2px; position: relative; z-index: 1; }
+.tts-chip {
+  max-width: 640px; margin: 0 auto 12px; padding: 9px 12px; border-radius: 14px;
+  border: 1px dashed var(--line); background: var(--surface);
+  font-size: 12.5px; font-weight: 500; color: var(--ink-2); line-height: 1.75; text-align: center;
+}
+
+.reveal-row { margin: 12px auto 0; }
+.reveal-btn {
+  width: 100%; min-height: 54px; border-radius: 18px; border: none;
+  background: linear-gradient(180deg, var(--primary-2), var(--primary)); color: var(--primary-ink);
+  font-weight: 700; font-size: 16px; letter-spacing: .01em;
+  box-shadow: 0 14px 26px -12px color-mix(in srgb, var(--primary) 80%, transparent), inset 0 1px 0 rgba(255, 255, 255, .25);
+  transition: transform .1s, filter .15s;
+}
+.reveal-btn:active { transform: translateY(2px) scale(.995); filter: brightness(.96); }
+.rate-row { margin: 12px auto 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.ratebtn {
+  min-height: 66px; padding: 8px 4px; border-radius: 18px;
+  border: 1.5px solid var(--line); background: var(--surface);
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px;
+  font-weight: 700; font-size: 14px; box-shadow: var(--shadow-sm);
+  transition: transform .1s, filter .15s;
+}
+.ratebtn small { font-weight: 500; font-size: 10.5px; opacity: .85; line-height: 1.3; }
+.ratebtn:active { transform: translateY(2px) scale(.97); }
+.ratebtn.again { border-color: color-mix(in srgb, var(--accent) 35%, transparent); color: var(--accent); background: var(--accent-soft); }
+.ratebtn.hard { border-color: color-mix(in srgb, var(--gold) 35%, transparent); color: var(--gold); background: var(--gold-soft); }
+.ratebtn.good { border-color: transparent; background: linear-gradient(180deg, var(--primary-2), var(--primary)); color: var(--primary-ink); }
+.ratebtn.easy { border-color: transparent; background: linear-gradient(180deg, color-mix(in srgb, var(--ok) 93%, var(--surface)), var(--ok)); color: var(--ok-ink); }
+
+.empty-state {
+  background: var(--surface); border: 1px solid var(--line); border-radius: 26px;
+  padding: 28px 18px 24px; text-align: center; box-shadow: var(--shadow-lg);
+}
+.empty-stamp {
+  width: 66px; height: 66px; margin: 0 auto 12px;
+  border: 3px solid var(--accent); border-radius: 16px; color: var(--accent);
+  display: grid; place-items: center; background: var(--accent-soft);
+  font-family: var(--font-jp); font-size: 32px; font-weight: 700; transform: rotate(-4deg);
+}
+.empty-state h2 { margin: 0 0 6px; font-size: 20px; }
+.empty-sub { color: var(--ink-2); font-size: 13.5px; margin: 0 auto 16px; max-width: 440px; line-height: 1.8; }
+.empty-actions { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
+.btn {
+  min-height: 48px; padding: 10px 18px; border-radius: 16px;
+  border: 1.5px solid var(--line); background: var(--surface); color: var(--ink);
+  font-weight: 700; font-size: 14px; transition: transform .1s, filter .15s;
+}
+.btn.primary { border-color: transparent; background: linear-gradient(180deg, var(--primary-2), var(--primary)); color: var(--primary-ink); box-shadow: 0 10px 20px -10px color-mix(in srgb, var(--primary) 75%, transparent); }
+.btn:active { transform: translateY(2px); filter: brightness(.97); }
+
+/* ---------- quiz ---------- */
+.seg {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px;
+  max-width: 720px; margin: 0 auto 10px; padding: 5px; border-radius: 999px;
+  background: var(--surface-2); border: 1px solid var(--line-2);
+}
+.segbtn {
+  min-height: 44px; padding: 6px 4px; border: none; border-radius: 999px;
+  background: transparent; color: var(--ink-2); font-weight: 600; font-size: 13px;
+  line-height: 1.35; transition: background .16s, color .16s, box-shadow .16s;
+}
+.segbtn.on { background: var(--surface); color: var(--primary); font-weight: 700; box-shadow: 0 2px 8px rgba(0, 0, 0, .1), 0 0 0 1px var(--line-2); }
+.quiz-head { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
+.pill {
+  display: inline-flex; align-items: center; gap: 4px; min-height: 34px; padding: 5px 13px;
+  border-radius: 999px; background: var(--surface); border: 1px solid var(--line);
+  font-size: 12.5px; font-weight: 600; color: var(--ink-2); white-space: nowrap;
+}
+.pill b { color: var(--ink); font-weight: 700; }
+.quiz-card {
+  max-width: 720px; margin: 0 auto; background: var(--surface);
+  border: 1px solid var(--line); border-radius: 26px; padding: 18px 16px 20px;
+  box-shadow: var(--shadow-lg);
+}
+.q-label { text-align: center; font-size: 13px; font-weight: 600; color: var(--ink-2); margin-bottom: 6px; }
+.q-prompt { text-align: center; margin: 8px 0 12px; }
+.q-prompt.q-prompt-spell { display: flex; flex-direction: column; align-items: center; gap: 4px; margin-top: 6px; }
+.q-prompt.q-prompt-spell .spell-big { font-size: clamp(28px, 8.4vw, 48px); }
+.q-prompt.jp-big { font-size: clamp(36px, 11vw, 62px); }
+.q-prompt.fa-prompt { font-size: clamp(25px, 7.6vw, 36px); font-weight: 700; line-height: 1.5; }
+.q-audio { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin: 6px 0 16px; }
+.listen-prompt { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.listen-big {
+  width: 112px; height: 112px; border-radius: 50%;
+  border: 2px solid var(--primary); background: var(--primary-soft); color: var(--primary);
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+  font-weight: 700; font-size: 13px; transition: transform .1s;
+}
+.listen-big:active { transform: scale(.94); }
+.q-options { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.opt-btn {
+  min-height: 58px; padding: 12px 12px; border-radius: 18px;
+  border: 1.5px solid var(--line); background: var(--surface-2);
+  font-weight: 700; font-size: 16px; line-height: 1.55; text-align: center;
+  word-break: break-word; transition: transform .1s, background .15s, border-color .15s;
+}
+.opt-btn.opt-jp { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; padding-block: 10px; }
+.opt-spell { font-family: var(--font-latin); font-weight: 700; font-size: 16.5px; line-height: 1.35; direction: ltr; unicode-bidi: isolate; overflow-wrap: anywhere; max-width: 100%; }
+.opt-jp-sub { font-family: var(--font-jp); font-weight: 400; font-size: 12.5px; line-height: 1.35; color: var(--ink-3); direction: ltr; unicode-bidi: isolate; }
+.listen-note {
+  margin: 2px auto 0; padding: 8px 12px; border-radius: 14px; max-width: 420px;
+  border: 1px dashed var(--line); background: var(--surface-2);
+  font-size: 12.5px; font-weight: 500; color: var(--ink-2); line-height: 1.75; text-align: center;
+}
+.opt-btn:active { transform: scale(.985); }
+.opt-btn.correct { border-color: var(--ok); background: var(--ok-soft); color: var(--ok); }
+.opt-btn.wrong { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.opt-btn[disabled] { opacity: 1; cursor: default; }
+.feedback {
+  display: flex; align-items: center; gap: 12px; margin-top: 16px; padding: 12px;
+  border-radius: 18px; border: 1.5px solid var(--line); background: var(--surface-2);
+  animation: cardIn .24s ease;
+}
+.feedback.ok { border-color: var(--ok); background: var(--ok-soft); }
+.feedback.bad { border-color: var(--accent); background: var(--accent-soft); }
+.fb-stamp {
+  width: 48px; height: 48px; flex: none; border: 2.5px solid currentColor; border-radius: 12px;
+  display: grid; place-items: center; font-family: var(--font-jp); font-size: 23px; font-weight: 700;
+  transform: rotate(-3deg); background: var(--surface);
+}
+.feedback.ok .fb-stamp { color: var(--ok); }
+.feedback.bad .fb-stamp { color: var(--accent); }
+.fb-body { min-width: 0; }
+.fb-title { font-weight: 700; font-size: 14px; margin-bottom: 2px; }
+.fb-word { display: flex; flex-wrap: wrap; gap: 8px; align-items: baseline; font-size: 16px; font-weight: 700; }
+.fb-kana { font-family: var(--font-jp-ui); font-weight: 500; color: var(--ink-2); font-size: 14px; }
+.fb-romaji { font-family: var(--font-latin); font-weight: 500; color: var(--ink-2); font-size: 14px; direction: ltr; unicode-bidi: isolate; }
+.fb-spell { font-family: var(--font-latin); font-weight: 700; font-size: 17px; direction: ltr; unicode-bidi: isolate; }
+.fb-jp { font-family: var(--font-jp); font-weight: 500; color: var(--ink-2); font-size: 13px; direction: ltr; unicode-bidi: isolate; }
+.fb-fa { font-size: 14px; font-weight: 600; }
+.fb-en { font-weight: 400; color: var(--ink-2); font-size: 13px; margin-inline-start: 6px; font-family: var(--font-serif); font-style: italic; }
+.fb-body .audio-row { justify-content: flex-start; margin-top: 8px; }
+.next-btn {
+  width: 100%; min-height: 52px; margin-top: 12px; border-radius: 16px; border: none;
+  background: linear-gradient(180deg, var(--primary-2), var(--primary)); color: var(--primary-ink); font-weight: 700; font-size: 16px;
+  transition: transform .1s;
+}
+.next-btn:active { transform: translateY(2px); }
+
+/* ---------- dictionary ---------- */
+.search-wrap { position: relative; max-width: 720px; margin: 0 auto 10px; }
+.search-input {
+  width: 100%; min-height: 52px; border-radius: 18px;
+  border: 1.5px solid var(--line); background: var(--surface); color: var(--ink);
+  padding-block: 10px; padding-inline: 16px 48px;
+  font-size: 15px; font-weight: 500; box-shadow: var(--shadow-sm);
+}
+.search-input::placeholder { color: var(--ink-3); }
+.search-input::-webkit-search-cancel-button { display: none; -webkit-appearance: none; }
+.clear-btn {
+  position: absolute; top: 50%; transform: translateY(-50%); inset-inline-end: 5px;
+  width: 44px; height: 44px; border-radius: 50%; border: none; background: transparent;
+  color: var(--ink-2); display: grid; place-items: center;
+}
+.clear-btn:active { background: var(--surface-2); }
+.chips { display: flex; gap: 8px; overflow-x: auto; padding: 2px 2px 10px; scrollbar-width: none; min-width: 0; max-width: 720px; margin: 0 auto; }
+.chips::-webkit-scrollbar { display: none; }
+.chip-btn {
+  flex: none; min-height: 42px; padding: 7px 15px; border-radius: 999px;
+  border: 1.5px solid var(--line); background: var(--surface); color: var(--ink-2);
+  font-size: 13px; font-weight: 600; white-space: nowrap; transition: background .15s, color .15s, border-color .15s;
+}
+.chip-btn.on { background: var(--primary); border-color: var(--primary); color: var(--primary-ink); font-weight: 700; }
+.word-count { font-size: 12.5px; color: var(--ink-2); font-weight: 600; margin: 0 4px 8px; max-width: 720px; }
+.word-list { list-style: none; margin: 0 auto; padding: 0; display: grid; grid-template-columns: 1fr; gap: 8px; max-width: 720px; }
+.word-card {
+  background: var(--surface); border: 1px solid var(--line); border-radius: 20px;
+  overflow: hidden; box-shadow: var(--shadow-sm); min-width: 0;
+}
+.word-card.open { border-color: var(--primary-2); box-shadow: var(--shadow-lg); }
+.word-head { display: flex; align-items: center; gap: 4px; padding: 5px 6px; }
+.word-main {
+  flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 1px;
+  text-align: start; background: transparent; border: none; padding: 7px 9px; border-radius: 14px;
+  min-height: 56px; justify-content: center;
+}
+.word-main:active { background: var(--surface-2); }
+.word-top { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; width: 100%; direction: ltr; }
+.word-spell { font-family: var(--font-latin); font-weight: 700; font-size: 17px; line-height: 1.4; color: var(--ink); direction: ltr; unicode-bidi: isolate; overflow-wrap: anywhere; min-width: 0; }
+.word-jp-muted { font-family: var(--font-jp); font-size: 12px; line-height: 1.4; color: var(--ink-3); direction: ltr; unicode-bidi: isolate; flex: none; white-space: nowrap; }
+.word-romaji { font-family: var(--font-latin); font-size: 12px; color: var(--ink-2); direction: ltr; unicode-bidi: isolate; }
+.word-sub { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; max-width: 100%; }
+.word-fa { font-size: 13.5px; font-weight: 600; color: var(--ink); }
+.word-box { flex: none; font-size: 10.5px; font-weight: 700; padding: 4px 9px; border-radius: 999px; white-space: nowrap; }
+.word-box.new { background: var(--gold-soft); color: var(--gold); }
+.word-box.due { background: var(--accent-soft); color: var(--accent); }
+.word-box.box { background: var(--primary-soft); color: var(--primary); }
+.word-detail { border-top: 1px dashed var(--line); margin: 2px 12px 0; padding: 10px 2px 12px; animation: cardIn .2s ease; }
+.wd-row { display: flex; gap: 8px; font-size: 13px; padding: 3px 0; }
+.wd-key { color: var(--ink-3); min-width: 62px; font-weight: 600; flex: none; }
+.wd-val { font-weight: 500; flex: 1; min-width: 0; word-break: break-word; }
+.wd-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+.btn.practice { min-height: 44px; padding: 8px 14px; background: var(--primary); border-color: transparent; color: var(--primary-ink); font-size: 13px; }
+.word-empty { grid-column: 1 / -1; text-align: center; color: var(--ink-2); padding: 26px 12px; font-size: 14px; }
+
+/* ---------- stats ---------- */
+.stat-card {
+  max-width: 860px; margin: 0 auto 12px; background: var(--surface);
+  border: 1px solid var(--line); border-radius: 24px; padding: 16px 15px 17px;
+  box-shadow: var(--shadow-sm);
+}
+.stat-card h2 { font-size: 15.5px; font-weight: 700; margin: 0 0 12px; display: flex; align-items: center; gap: 8px; }
+.stat-card h2::before { content: ""; width: 4px; height: 16px; border-radius: 2px; background: var(--accent); flex: none; }
+.stat-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 9px; }
+.stat-tile { background: var(--surface-2); border: 1px solid var(--line-2); border-radius: 16px; padding: 10px 12px; min-width: 0; }
+.stat-tile b { display: block; font-size: 23px; font-weight: 700; line-height: 1.35; }
+.stat-tile span { font-size: 11.5px; color: var(--ink-2); font-weight: 500; line-height: 1.5; }
+.stat-tile.wide { grid-column: 1 / -1; }
+.stat-tile.wide b { font-size: 18px; }
+.ltr-inline { direction: ltr; unicode-bidi: isolate; display: inline-block; font-family: var(--font-serif); }
+.bar-row { margin-bottom: 10px; }
+.bar-row:last-child { margin-bottom: 0; }
+.bar-head { display: flex; justify-content: space-between; align-items: baseline; font-size: 12.5px; font-weight: 600; color: var(--ink-2); margin-bottom: 3px; }
+.bar-count { color: var(--ink); font-weight: 700; }
+.bar-track { height: 10px; border-radius: 99px; background: var(--surface-3); overflow: hidden; }
+.bar-fill { height: 100%; border-radius: 99px; min-width: 2px; transition: width .5s cubic-bezier(.2, .7, .2, 1); }
+.tts-line { font-size: 12.5px; font-weight: 600; padding: 10px 12px; border-radius: 14px; border: 1px dashed var(--line); background: var(--surface-2); margin-bottom: 8px; line-height: 1.7; }
+.tts-line.ready { border-color: var(--ok); background: var(--ok-soft); color: var(--ok); }
+.tts-line.warn { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.note { font-size: 12px; color: var(--ink-2); line-height: 1.85; margin: 4px 0 0; }
+
+/* update card */
+.update-card .upd-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.update-card .upd-meta { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.update-card .upd-meta b { font-size: 13.5px; font-weight: 700; }
+.update-card .upd-meta span { font-size: 11.5px; color: var(--ink-3); font-weight: 500; }
+.upd-btn { min-height: 46px; padding: 8px 16px; border-radius: 14px; font-size: 13.5px; flex: none; }
+.upd-btn[disabled] { opacity: .65; }
+.upd-btn.busy { position: relative; color: transparent !important; }
+.upd-btn.busy::after {
+  content: ""; position: absolute; top: 50%; left: 50%; width: 18px; height: 18px;
+  margin: -9px 0 0 -9px; border-radius: 50%;
+  border: 2.5px solid var(--primary-ink); border-top-color: transparent; animation: spin .8s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+.upd-status { margin: 10px 0 0; padding: 9px 12px; border-radius: 14px; background: var(--surface-2); border: 1px dashed var(--line); font-size: 12.5px; font-weight: 500; color: var(--ink-2); line-height: 1.8; }
+.upd-status.ok { border-color: var(--ok); background: var(--ok-soft); color: var(--ok); }
+.upd-status.warn { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.foot-note { text-align: center; font-size: 11.5px; color: var(--ink-3); margin: 4px 0 10px; line-height: 1.8; }
+
+/* ---------- bottom navigation ---------- */
+.tabbar {
+  position: fixed; inset-inline: 0; bottom: 0; z-index: 40; pointer-events: none;
+  padding: 0 8px calc(8px + env(safe-area-inset-bottom));
+}
+.tabbar-inner {
+  pointer-events: auto; max-width: 620px; margin: 0 auto;
+  display: grid; grid-template-columns: repeat(5, 1fr); gap: 2px;
+  padding: 6px; border-radius: 24px;
+  background: var(--surface);
+  background: color-mix(in srgb, var(--surface) 90%, transparent);
+  -webkit-backdrop-filter: saturate(160%) blur(18px);
+  backdrop-filter: saturate(160%) blur(18px);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-lg);
+}
+.tabbtn {
+  min-height: 54px; border: none; border-radius: 17px; background: transparent;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px;
+  font-size: 11px; font-weight: 600; color: var(--ink-3);
+  transition: color .18s, background .18s, transform .1s;
+}
+.tabbtn svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.tabbtn.active { color: var(--primary); background: var(--primary-soft); font-weight: 700; }
+.tabbtn:active { transform: scale(.94); }
+.panel:focus { outline: none; }
+
+/* ---------- Nosrat audio course ---------- */
+.ns-wrap { max-width: 720px; margin: 0 auto; }
+.ns-lead {
+  position: relative; overflow: hidden;
+  background: linear-gradient(150deg, var(--hero-from) 0%, var(--hero-to) 100%);
+  color: var(--hero-ink);
+  border-radius: 26px; padding: 16px 18px 15px; box-shadow: var(--shadow-lg); margin-bottom: 12px;
+}
+.ns-lead::after { content: "音"; position: absolute; left: -8px; bottom: -34px; font-family: var(--font-jp); font-size: 130px; line-height: 1; opacity: .10; pointer-events: none; }
+.ns-lead h2 { margin: 0 0 6px; font-size: 19px; font-weight: 700; display: flex; align-items: center; gap: 8px; position: relative; z-index: 1; }
+.ns-lead p { margin: 0; font-size: 12.5px; line-height: 1.85; position: relative; z-index: 1; opacity: .92; }
+.ns-lead b { font-weight: 700; }
+.ns-lead .ns-lead-meta { margin-top: 10px; display: inline-flex; align-items: center; min-height: 30px; padding: 3px 12px; border-radius: 999px; background: color-mix(in srgb, var(--hero-ink) 16%, transparent); color: inherit; font-size: 11.5px; font-weight: 700; opacity: 1; }
+.ns-list { display: grid; gap: 10px; }
+.ns-card {
+  display: flex; align-items: center; gap: 11px; min-width: 0;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 22px;
+  padding: 12px 12px; box-shadow: var(--shadow-sm);
+  transition: transform .12s, box-shadow .18s, border-color .18s;
+}
+.ns-card:active { transform: scale(.992); }
+.ns-card.done { border-color: color-mix(in srgb, var(--ok) 55%, transparent); }
+.ns-num {
+  width: 46px; height: 46px; flex: none; display: grid; place-items: center;
+  border-radius: 15px; background: var(--accent-soft); color: var(--accent);
+  font-weight: 700; font-size: 20px; line-height: 1;
+}
+.ns-card.done .ns-num { background: var(--ok-soft); color: var(--ok); }
+.ns-card-main { flex: 1; min-width: 0; }
+.ns-card-title { font-size: 15px; font-weight: 700; line-height: 1.5; }
+.ns-card-sub { font-size: 11.5px; color: var(--ink-2); line-height: 1.65; }
+.ns-card-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 9px; margin-top: 4px; font-size: 11px; font-weight: 600; color: var(--ink-3); }
+.ns-done-badge { display: inline-flex; align-items: center; gap: 3px; padding: 1px 8px; border-radius: 999px; background: var(--ok-soft); color: var(--ok); font-weight: 700; }
+.ns-pos-badge { color: var(--primary); font-weight: 700; }
+.ns-go {
+  flex: none; min-height: 46px; min-width: 68px; padding: 8px 14px; border-radius: 999px; border: none;
+  background: linear-gradient(180deg, var(--primary-2), var(--primary)); color: var(--primary-ink); font-weight: 700; font-size: 13.5px;
+  box-shadow: 0 8px 16px -8px color-mix(in srgb, var(--primary) 80%, transparent);
+  transition: transform .1s, filter .15s;
+}
+.ns-go.ghost { background: var(--surface-2); color: var(--primary); box-shadow: none; border: 1.5px solid var(--primary); }
+.ns-go:active { transform: translateY(2px); filter: brightness(.95); }
+
+.ns-top { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+.ns-back {
+  flex: none; min-height: 44px; padding: 6px 13px; border-radius: 14px;
+  border: 1.5px solid var(--line); background: var(--surface); color: var(--ink-2);
+  font-size: 12.5px; font-weight: 700;
+}
+.ns-back:active { transform: scale(.97); }
+.ns-ptitle { flex: 1; min-width: 0; font-size: 13.5px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ns-kana-tg { flex: none; min-height: 42px; padding: 6px 12px; font-size: 12px; border: 1.5px solid var(--line); background: var(--surface); border-radius: 999px; }
+.ns-kana-tg.on { background: var(--primary); border-color: var(--primary); color: var(--primary-ink); }
+.ns-kana-tg:not(.on) { color: var(--ink-2); }
+
+.ns-stage {
+  position: relative; overflow: hidden;
+  background: var(--surface);
+  background: linear-gradient(180deg, var(--surface) 0%, var(--surface) 70%, color-mix(in srgb, var(--surface) 90%, var(--primary) 10%) 100%);
+  border: 1px solid var(--line); border-radius: 28px;
+  min-height: 322px; padding: 15px 17px 13px;
+  display: flex; flex-direction: column; box-shadow: var(--shadow-lg);
+}
+.ns-stage::after { content: ""; position: absolute; inset: 7px; border: 1px solid var(--line-2); border-radius: 22px; pointer-events: none; }
+.ns-stage-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; position: relative; z-index: 1; }
+.ns-phase { display: inline-flex; align-items: center; min-height: 30px; padding: 2px 13px; border-radius: 999px; font-size: 12.5px; font-weight: 700; }
+.ns-phase.ph-intro, .ns-phase.ph-outro { background: var(--gold-soft); color: var(--gold); }
+.ns-phase.ph-dialogue, .ns-phase.ph-teach { background: var(--primary-soft); color: var(--primary); }
+.ns-phase.ph-repeat { background: var(--accent-soft); color: var(--accent); }
+.ns-phase.ph-recall { background: var(--accent); color: var(--accent-ink); }
+.ns-phase.ph-answer { background: var(--ok-soft); color: var(--ok); }
+.ns-stage-center {
+  flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 8px; text-align: center; padding: 14px 4px 6px; position: relative; z-index: 1; min-width: 0;
+}
+.ns-fa { margin: 0; font-size: clamp(17px, 4.9vw, 22px); font-weight: 600; line-height: 1.8; max-width: 100%; }
+.ns-spell {
+  font-family: var(--font-latin); font-weight: 800; font-size: clamp(25px, 7.4vw, 44px);
+  line-height: 1.22; letter-spacing: .005em; color: var(--ink);
+  direction: ltr; unicode-bidi: isolate; overflow-wrap: anywhere; max-width: 100%;
+}
+.ns-spell.ok { color: var(--ok); }
+.ns-spell.hidden-spell { display: none; }
+.ns-kana { font-family: var(--font-jp-ui); font-size: 15px; color: var(--ink-3); direction: ltr; unicode-bidi: isolate; }
+.ns-chain { font-family: var(--font-latin); font-weight: 700; font-size: 13px; line-height: 1.7; color: var(--primary); direction: ltr; unicode-bidi: isolate; overflow-wrap: anywhere; max-width: 100%; }
+.ns-chain-lbl { display: block; direction: rtl; font-family: var(--font-fa); font-size: 11px; font-weight: 600; color: var(--ink-3); line-height: 1.6; }
+.ns-reveal-row { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; align-items: center; max-width: 100%; }
+.ns-reveal-row[hidden] { display: none; }
+.ns-reveal {
+  min-height: 44px; padding: 7px 16px; border-radius: 999px; border: 1.5px dashed var(--primary-2);
+  background: var(--surface-2); color: var(--primary); font-size: 13px; font-weight: 700;
+}
+.ns-reveal:active { transform: scale(.96); background: var(--primary-soft); }
+.ns-hintbtn {
+  min-height: 44px; padding: 7px 15px; border-radius: 999px; border: 1.5px dashed var(--gold);
+  background: var(--gold-soft); color: var(--gold); font-size: 13px; font-weight: 700;
+}
+.ns-hintbtn:active { transform: scale(.96); }
+.ns-mnem {
+  width: 100%; max-width: 100%; box-sizing: border-box; text-align: right; margin-top: 4px;
+  background: var(--gold-soft); border: 1px solid var(--line-2); border-radius: 16px; padding: 9px 12px 10px;
+}
+.ns-mnem-lbl { display: inline-block; font-size: 11.5px; font-weight: 700; color: var(--gold); margin-bottom: 3px; }
+.ns-mnem p { margin: 0; font-size: 13.5px; font-weight: 600; line-height: 1.9; color: var(--ink); overflow-wrap: anywhere; }
+.ns-card-words { font-family: var(--font-latin); font-size: 12px; font-weight: 700; color: var(--primary); line-height: 1.6; direction: ltr; unicode-bidi: isolate; overflow-wrap: anywhere; }
+.ns-count { display: none; flex-direction: column; align-items: center; gap: 2px; position: relative; z-index: 1; }
+.ns-count.show { display: flex; }
+.ns-ring-wrap { position: relative; width: 78px; height: 78px; }
+.ns-ring { width: 78px; height: 78px; transform: rotate(-90deg); display: block; }
+.ns-ring-bg { fill: none; stroke: var(--surface-3); stroke-width: 7; }
+.ns-ring-fg { fill: none; stroke: var(--accent); stroke-width: 7; stroke-linecap: round; }
+.ns-ring-num { position: absolute; inset: 0; display: grid; place-items: center; font-size: 27px; font-weight: 700; color: var(--accent); line-height: 1; }
+.ns-count-lbl { font-size: 12px; font-weight: 700; color: var(--accent); }
+.ns-hint { margin: 0; text-align: center; font-size: 12px; color: var(--ink-3); font-weight: 500; min-height: 20px; position: relative; z-index: 1; }
+
+.ns-controls { display: grid; gap: 10px; margin-top: 12px; }
+.ns-transport { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 10px; }
+.ns-skip {
+  width: 62px; height: 58px; padding: 4px 2px; border-radius: 18px; border: 1.5px solid var(--line);
+  background: var(--surface); color: var(--ink); font-weight: 700; font-size: 11px; line-height: 1.2;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px;
+  box-shadow: var(--shadow-sm); transition: transform .1s, background .15s;
+}
+.ns-skip svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.ns-skip:active { transform: scale(.95); background: var(--primary-soft); }
+.ns-skip[disabled] { opacity: .4; }
+.ns-play {
+  min-height: 58px; width: 100%; max-width: 260px; margin: 0 auto; border-radius: 999px; border: none;
+  background: linear-gradient(180deg, var(--primary-2), var(--primary)); color: var(--primary-ink);
+  font-weight: 700; font-size: 16px;
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  box-shadow: 0 14px 26px -12px color-mix(in srgb, var(--primary) 85%, transparent), inset 0 1px 0 rgba(255, 255, 255, .25);
+  transition: transform .1s, filter .15s;
+}
+.ns-play svg { width: 22px; height: 22px; fill: currentColor; }
+.ns-play:active { transform: translateY(2px); filter: brightness(.96); }
+.ns-repeat {
+  width: 100%; min-height: 48px; padding: 5px 10px; border-radius: 16px;
+  border: 1.5px solid color-mix(in srgb, var(--accent) 35%, transparent);
+  background: var(--accent-soft); color: var(--accent);
+  font-weight: 700; font-size: 13px; line-height: 1.3;
+  display: flex; align-items: center; justify-content: center; gap: 8px; flex-wrap: wrap;
+  transition: transform .1s, filter .15s;
+}
+.ns-repeat small { font-size: 10.5px; font-weight: 600; opacity: .8; }
+.ns-repeat:active { transform: translateY(2px); filter: brightness(.97); }
+.ns-opt-block { display: grid; gap: 5px; }
+.ns-row-cap { font-size: 11px; font-weight: 700; color: var(--ink-3); padding-right: 4px; }
+.ns-opt-row { display: grid; gap: 6px; }
+.ns-opt-row.four { grid-template-columns: repeat(4, 1fr); }
+.ns-opt-row.three { grid-template-columns: repeat(3, 1fr); }
+.ns-opt {
+  min-height: 50px; padding: 4px 2px; border-radius: 15px; border: 1.5px solid var(--line);
+  background: var(--surface); color: var(--ink-2); font-weight: 700; font-size: 12.5px; line-height: 1.25;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px;
+  transition: transform .1s, background .15s, color .15s, border-color .15s;
+}
+.ns-opt small { font-size: 9.5px; font-weight: 600; color: var(--ink-3); }
+.ns-opt[aria-pressed="true"] { background: linear-gradient(180deg, var(--primary-2), var(--primary)); border-color: transparent; color: var(--primary-ink); box-shadow: 0 8px 16px -8px color-mix(in srgb, var(--primary) 80%, transparent); }
+.ns-opt[aria-pressed="true"] small { color: var(--primary-ink); opacity: .82; }
+.ns-opt:active { transform: translateY(1px); }
+
+.ns-done {
+  background: var(--surface); border: 1px solid var(--line); border-radius: 26px;
+  padding: 26px 16px; text-align: center; box-shadow: var(--shadow-lg);
+}
+.ns-done-stamp {
+  width: 72px; height: 72px; margin: 0 auto 10px; border: 3px solid var(--ok); border-radius: 50%;
+  color: var(--ok); background: var(--ok-soft); display: grid; place-items: center;
+  font-size: 32px; font-weight: 700;
+}
+.ns-done h3 { margin: 0 0 4px; font-size: 20px; font-weight: 700; }
+.ns-done p { margin: 0 auto 14px; font-size: 13px; color: var(--ink-2); line-height: 1.85; max-width: 420px; }
+.ns-done-actions { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
+.ns-done-actions .btn { min-height: 48px; }
+@media (max-width: 370px) {
+  .ns-card { gap: 8px; padding: 10px 9px; }
+  .ns-num { width: 42px; height: 42px; font-size: 18px; }
+  .ns-go { min-width: 62px; padding: 8px 10px; }
+  .ns-skip { width: 54px; height: 54px; }
+}
+
+/* ---------- toast ---------- */
+.toast {
+  position: fixed; left: 50%; bottom: calc(100px + env(safe-area-inset-bottom));
+  transform: translate(-50%, 14px); max-width: min(92vw, 430px);
+  background: var(--ink); color: var(--bg); padding: 10px 16px; border-radius: 16px;
+  font-size: 12.5px; font-weight: 600; text-align: center; line-height: 1.7;
+  opacity: 0; pointer-events: none; transition: opacity .22s, transform .22s; z-index: 60;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, .3);
+}
+.toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+/* ---------- wider windows ---------- */
+@media (min-width: 640px) {
+  .stat-grid.four { grid-template-columns: repeat(4, 1fr); }
+  .q-options { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 420px) {
+  .q-options { grid-template-columns: 1fr; }
+  .brand h1 { font-size: 16px; }
+  .head-chip { padding: 5px 10px; font-size: 11.5px; }
+  .panels { padding: 12px 10px 0; }
+  .tabbar { padding-inline: 6px; }
+}
+@media (min-width: 760px) {
+  .panels { padding: 20px 24px 0; }
+  .masthead-inner { padding: 11px 24px; }
+  .study-card { min-height: 392px; padding: 20px 26px 16px; }
+  .word-list { grid-template-columns: 1fr 1fr; align-items: start; }
+  .app { padding-bottom: calc(112px + env(safe-area-inset-bottom)); }
+  .toast { bottom: calc(112px + env(safe-area-inset-bottom)); }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .001ms !important; transition-duration: .001ms !important; }
+}
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">語</span>
+        <div class="brand-text">
+          <h1>مرور ژاپنی</h1>
+          <p class="brand-sub">واژه‌نامهٔ دولینگو · <span id="headWords">۲۰۸</span> لغت</p>
+        </div>
+      </div>
+      <div class="head-actions">
+        <button type="button" class="icon-btn theme-btn" id="themeBtn" aria-label="تغییر حالت روشن و تاریک" title="حالت روشن / تاریک">
+          <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.2 8.2 0 0 1 9.5 4a8.3 8.3 0 1 0 10.5 10.5z"/></svg>
+          <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.2M12 19v2.2M2.8 12H5M19 12h2.2M5.5 5.5l1.6 1.6M16.9 16.9l1.6 1.6M18.5 5.5l-1.6 1.6M7.1 16.9l-1.6 1.6"/></svg>
+        </button>
+        <span class="head-chip" id="headStreak" title="روزهای پیاپی دولینگو"><span class="dot"></span>۱۸۴ روز</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="update-banner" id="updateBanner" role="status" hidden>
+    <span class="ub-icon" aria-hidden="true">✨</span>
+    <span class="ub-text" id="updateBannerText">درس جدید اضافه شد!</span>
+    <button type="button" class="ub-btn" id="updateBannerBtn">دیدن درس‌ها</button>
+    <button type="button" class="ub-close" id="updateBannerClose" aria-label="بستن پیام">×</button>
+  </div>
+
+  <main class="panels" id="main">
+
+    <!-- ============ 1. SMART REVIEW (SRS) ============ -->
+    <section class="panel" id="tab-study" role="tabpanel" aria-label="جعبه لایتنر">
+      <div class="leitner-card">
+        <div class="leitner-head">
+          <span class="leitner-title">مسیر لایتنر</span>
+          <span class="leitner-sub" id="leitnerSub">—</span>
+        </div>
+        <div class="leitner-rail" id="leitnerRail" aria-hidden="true"></div>
+        <div class="box-strip" id="boxStrip" role="group" aria-label="جعبه‌های لایتنر">
+          <button type="button" class="box-tile today on" data-box="today" aria-pressed="true">
+            <span class="bt-name"><span class="bt-dot" aria-hidden="true"></span>امروز</span>
+            <span class="bt-count">۰</span>
+            <span class="bt-days">در صف</span>
+            <span class="bt-meter" aria-hidden="true"></span>
+          </button>
+          <button type="button" class="box-tile" data-box="1" aria-pressed="false">
+            <span class="bt-name"><span class="bt-dot" aria-hidden="true"></span>جعبه ۱</span>
+            <span class="bt-count">۰</span>
+            <span class="bt-days">۱ روز</span>
+            <span class="bt-meter" aria-hidden="true"></span>
+          </button>
+          <button type="button" class="box-tile" data-box="2" aria-pressed="false">
+            <span class="bt-name"><span class="bt-dot" aria-hidden="true"></span>جعبه ۲</span>
+            <span class="bt-count">۰</span>
+            <span class="bt-days">۳ روز</span>
+            <span class="bt-meter" aria-hidden="true"></span>
+          </button>
+          <button type="button" class="box-tile" data-box="3" aria-pressed="false">
+            <span class="bt-name"><span class="bt-dot" aria-hidden="true"></span>جعبه ۳</span>
+            <span class="bt-count">۰</span>
+            <span class="bt-days">۷ روز</span>
+            <span class="bt-meter" aria-hidden="true"></span>
+          </button>
+          <button type="button" class="box-tile" data-box="4" aria-pressed="false">
+            <span class="bt-name"><span class="bt-dot" aria-hidden="true"></span>جعبه ۴</span>
+            <span class="bt-count">۰</span>
+            <span class="bt-days">۱۴ روز</span>
+            <span class="bt-meter" aria-hidden="true"></span>
+          </button>
+          <button type="button" class="box-tile" data-box="5" aria-pressed="false">
+            <span class="bt-name"><span class="bt-dot" aria-hidden="true"></span>جعبه ۵</span>
+            <span class="bt-count">۰</span>
+            <span class="bt-days">۳۰ روز</span>
+            <span class="bt-meter" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+      <div class="study-tools">
+        <div class="toggles">
+          <button type="button" class="tg on" id="tgSpell" aria-pressed="true">هجی انگلیسی</button>
+          <button type="button" class="tg" id="tgScript" aria-pressed="false">خط ژاپنی</button>
+          <button type="button" class="tg" id="tgKana" aria-pressed="false">هیراگانا</button>
+        </div>
+        <span class="today-pill" id="todayPill">امروز: ۰ مرور</span>
+      </div>
+      <div class="study-progress-row">
+        <div class="progress" aria-hidden="true"><div class="bar" id="studyBar"></div></div>
+        <span class="progress-txt" id="studyProgress">—</span>
+      </div>
+      <p class="tts-chip" id="ttsChip" hidden>پخش صوتی خودکار در این دستگاه در دسترس نیست؛ با تلفظ هجی‌شده تمرین کن.</p>
+      <div class="deck-wrap">
+        <div class="study-card" id="studyDeck"></div>
+        <div class="reveal-row" id="revealRow" hidden>
+          <button type="button" class="reveal-btn">نمایش معنی</button>
+        </div>
+        <div class="rate-row" id="rateRow" hidden>
+          <button type="button" class="ratebtn again" data-rating="again"><span>دوباره</span><small>چند کارت بعد</small></button>
+          <button type="button" class="ratebtn hard" data-rating="hard"><span>سخت</span><small>۱ روز</small></button>
+          <button type="button" class="ratebtn good" data-rating="good"><span>خوب</span><small id="rateGoodSub">۱ روز</small></button>
+          <button type="button" class="ratebtn easy" data-rating="easy"><span>عالی</span><small id="rateEasySub">۳ روز</small></button>
+        </div>
+        <div class="empty-state" id="studyEmpty" hidden></div>
+      </div>
+    </section>
+
+    <!-- ============ 2. NOSRAT AUDIO COURSE ============ -->
+    <section class="panel" id="tab-nosrat" role="tabpanel" aria-label="دورهٔ نصرت" hidden>
+      <div class="ns-wrap">
+        <div id="nsListScreen">
+          <div class="ns-lead">
+            <h2>دورهٔ صوتی نصرت (آرام و عمیق)</h2>
+            <p>گوش بده، با صدای بلند تکرار کن، بعد خودت بگو. هر درس فقط <b>۳ تا ۴ کلمهٔ جدید</b> دارد و آهسته جلو می‌رود: کلمهٔ طولانی بخش‌بخش از آخر به اول گفته می‌شود و هر کلمه یک <b>رمز حافظهٔ فارسی</b> دارد. هندزفری بگذار و اگر مکث‌ها کوتاه بود از «مکث اضافه» در پایین پخش‌کننده استفاده کن.</p>
+            <p class="ns-lead-meta" id="nsLeadMeta"></p>
+          </div>
+          <div class="ns-list" id="nsList"></div>
+        </div>
+
+        <div id="nsPlayer" hidden>
+          <div class="ns-top">
+            <button type="button" class="ns-back" id="nsBack">→ درس‌ها</button>
+            <span class="ns-ptitle" id="nsPTitle"></span>
+            <button type="button" class="tg ns-kana-tg" id="nsKanaTg" aria-pressed="false">خط ژاپنی</button>
+          </div>
+          <div class="study-progress-row">
+            <div class="progress" aria-hidden="true"><div class="bar" id="nsBar"></div></div>
+            <span class="progress-txt" id="nsProgTxt">—</span>
+          </div>
+
+          <div id="nsPlayView">
+            <div class="ns-stage" id="nsStage">
+              <div class="ns-stage-top">
+                <span class="ns-phase" id="nsPhase">گوش بده</span>
+                <span class="chip cat" id="nsSpeaker" hidden></span>
+              </div>
+              <div class="ns-stage-center">
+                <p class="ns-fa" id="nsFa"></p>
+                <div class="ns-spell" id="nsSpell" dir="ltr"></div>
+                <div class="ns-chain" id="nsChain" hidden></div>
+                <div class="ns-kana" id="nsKana" dir="ltr" hidden></div>
+                <div class="ns-reveal-row" id="nsRevealRow" hidden>
+                  <button type="button" class="ns-reveal" id="nsRevealBtn" hidden>نمایش هجی</button>
+                  <button type="button" class="ns-hintbtn" id="nsHintBtn" hidden>💡 نکته حافظه</button>
+                </div>
+                <div class="ns-mnem" id="nsMnem" hidden>
+                  <span class="ns-mnem-lbl">💡 رمز حافظه</span>
+                  <p id="nsMnemTxt"></p>
+                </div>
+              </div>
+              <div class="ns-count" id="nsCount">
+                <div class="ns-ring-wrap">
+                  <svg class="ns-ring" viewBox="0 0 80 80" aria-hidden="true">
+                    <circle class="ns-ring-bg" cx="40" cy="40" r="33"/>
+                    <circle class="ns-ring-fg" id="nsRingFg" cx="40" cy="40" r="33"/>
+                  </svg>
+                  <div class="ns-ring-num" id="nsCountNum">۳</div>
+                </div>
+                <span class="ns-count-lbl" id="nsCountLbl">با صدای بلند بگو…</span>
+              </div>
+              <p class="ns-hint" id="nsHint"></p>
+            </div>
+
+            <div class="ns-controls">
+              <div class="ns-transport">
+                <button type="button" class="ns-skip" id="nsPrev" aria-label="گام قبلی">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+                  <span>قبلی</span>
+                </button>
+                <button type="button" class="ns-play" id="nsPlayBtn" aria-label="پخش"></button>
+                <button type="button" class="ns-skip" id="nsNext" aria-label="گام بعدی">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
+                  <span>بعدی</span>
+                </button>
+              </div>
+              <button type="button" class="ns-repeat" id="nsRepeat" aria-label="تکرار این گام">
+                <span>🔁 تکرار این گام</span><small>از اول همین گام</small>
+              </button>
+              <div class="ns-opt-block">
+                <span class="ns-row-cap">سرعت پخش (آرام‌تر = یادگیری بیشتر)</span>
+                <div class="ns-opt-row four" id="nsSpeedRow" role="group" aria-label="سرعت پخش">
+                  <button type="button" class="ns-opt" data-speed="0.7" aria-pressed="false">۰.۷×</button>
+                  <button type="button" class="ns-opt" data-speed="0.85" aria-pressed="false">۰.۸۵×</button>
+                  <button type="button" class="ns-opt" data-speed="1" aria-pressed="true">۱×</button>
+                  <button type="button" class="ns-opt" data-speed="1.15" aria-pressed="false">۱.۱۵×</button>
+                </div>
+              </div>
+              <div class="ns-opt-block">
+                <span class="ns-row-cap">مکث اضافه برای جواب دادن</span>
+                <div class="ns-opt-row three" id="nsPauseRow" role="group" aria-label="مدت مکث اضافه">
+                  <button type="button" class="ns-opt" data-extra="0" aria-pressed="true">عادی<small>+۰ ثانیه</small></button>
+                  <button type="button" class="ns-opt" data-extra="1.5" aria-pressed="false">راحت<small>+۱.۵ ثانیه</small></button>
+                  <button type="button" class="ns-opt" data-extra="3" aria-pressed="false">خیلی آرام<small>+۳ ثانیه</small></button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="ns-done" id="nsDone" hidden></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3. QUIZ ============ -->
+    <section class="panel" id="tab-quiz" role="tabpanel" aria-label="آزمون" hidden>
+      <div class="seg" role="group" aria-label="حالت آزمون">
+        <button type="button" class="segbtn" data-qmode="jp2fa" aria-pressed="true">ژاپنی ← فارسی</button>
+        <button type="button" class="segbtn" data-qmode="fa2jp" aria-pressed="false">فارسی ← ژاپنی</button>
+        <button type="button" class="segbtn" data-qmode="listen" aria-pressed="false">شنیداری (صوتی)</button>
+      </div>
+      <div class="quiz-head">
+        <span class="pill">درست: <b id="qOk">۰</b> از <b id="qN">۰</b></span>
+        <span class="pill" id="qAcc">دقت: —</span>
+      </div>
+      <div class="quiz-card" id="quizCard"></div>
+    </section>
+
+    <!-- ============ 4. DICTIONARY ============ -->
+    <section class="panel" id="tab-words" role="tabpanel" aria-label="همه لغات" hidden>
+      <div class="search-wrap">
+        <input type="search" id="wordSearch" class="search-input" placeholder="جست‌وجو: هجی انگلیسی، روماجی، فارسی، انگلیسی، ژاپنی" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="جست‌وجو در لغت‌ها">
+        <button type="button" class="clear-btn" id="wordClear" aria-label="پاک کردن جست‌وجو" hidden>
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+      <div class="chips" id="wordChips"></div>
+      <p class="word-count" id="wordCount"></p>
+      <ul class="word-list" id="wordList"></ul>
+    </section>
+
+    <!-- ============ 5. STATS & UPDATE ============ -->
+    <section class="panel" id="tab-stats" role="tabpanel" aria-label="آمار و به‌روزرسانی" hidden>
+      <div class="stat-card">
+        <h2>وضعیت دولینگو</h2>
+        <div class="stat-grid">
+          <div class="stat-tile"><b id="stDuoStreak">۱۸۴</b><span>روز پیاپی در دولینگو</span></div>
+          <div class="stat-tile"><b id="stDuoWords">۲۰۸</b><span>لغت یادگرفته‌شده</span></div>
+          <div class="stat-tile wide">
+            <b><span class="ltr-inline" id="stDuoSection">Section 2, Unit 6</span></b>
+            <span><span class="ltr-inline" id="stDuoUnit">Talk about your daily routine</span> — دربارهٔ روال روزانه‌ات حرف بزن</span>
+          </div>
+          <div class="stat-tile"><b id="stSyncDate">—</b><span>آخرین همگام‌سازی · <span class="ltr-inline" id="stSyncIso">2026-12-25</span></span></div>
+          <div class="stat-tile"><b id="stNewToday">۰</b><span>لغت جدید امروز</span></div>
+        </div>
+      </div>
+
+      <div class="stat-card">
+        <h2>آمار مرور من</h2>
+        <div class="stat-grid four">
+          <div class="stat-tile"><b id="stToday">۰</b><span>مرور امروز</span></div>
+          <div class="stat-tile"><b id="stAcc">—</b><span>دقت امروز</span></div>
+          <div class="stat-tile"><b id="stAppStreak">۰</b><span>روز پیاپی این اپ</span></div>
+          <div class="stat-tile"><b id="stTotal">۰</b><span>کل مرورها</span></div>
+        </div>
+      </div>
+
+      <div class="stat-card">
+        <h2>توزیع جعبه‌های لایتنر</h2>
+        <div id="boxBars"></div>
+      </div>
+
+      <div class="stat-card update-card" id="updateCard">
+        <h2>به‌روزرسانی درس‌ها</h2>
+        <div class="upd-row">
+          <div class="upd-meta">
+            <b id="updVersion">نسخهٔ محتوا: —</b>
+            <span id="updChecked">آخرین بررسی: —</span>
+          </div>
+          <button type="button" class="btn primary upd-btn" id="updBtn">به‌روزرسانی درس‌ها</button>
+        </div>
+        <p class="upd-status" id="updStatus">اپ به‌طور کامل آفلاین کار می‌کند. اگر اینترنت باشد، هر بار که اپ باز شود درس‌ها و لغت‌های تازه خودکار بررسی و اضافه می‌شوند؛ پیشرفت مرور تو دست‌نخورده می‌ماند.</p>
+      </div>
+
+      <div class="stat-card">
+        <h2>صدا و ذخیره‌سازی</h2>
+        <div class="tts-line" id="ttsStatus">وضعیت صدا: در حال بارگذاری…</div>
+        <p class="note">صدای واقعی ژاپنی (فایل audio.mp3 با صدای طبیعی) داخل خود اپ است و آفلاین کار می‌کند؛ نیازی به موتور گفتار گوشی (TTS) نیست. دکمهٔ «آرام ۰.۷×» همان صدای واقعی را کمی کندتر پخش می‌کند.</p>
+      </div>
+      <p class="foot-note">مرور ژاپنی · <span id="footWords">۲۰۸</span> لغت دولینگو · آفلاین‌اول با به‌روزرسانی خودکار درس‌ها</p>
+    </section>
+  </main>
+
+  <nav class="tabbar" aria-label="بخش‌های اپ">
+    <div class="tabbar-inner" role="tablist">
+      <button class="tabbtn" type="button" role="tab" data-tab="study" aria-selected="true" aria-label="جعبه لایتنر">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="6.5" width="12.5" height="14" rx="2.5"/><path d="M8 3.5h10.5a2 2 0 0 1 2 2V16"/><path d="M8 11.5h5"/></svg>
+        <span>لایتنر</span>
+      </button>
+      <button class="tabbtn" type="button" role="tab" data-tab="nosrat" aria-selected="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 15.5v-3.5a7.5 7.5 0 0 1 15 0v3.5"/><rect x="3.5" y="14.5" width="4" height="6" rx="1.7"/><rect x="16.5" y="14.5" width="4" height="6" rx="1.7"/></svg>
+        <span>نصرت</span>
+      </button>
+      <button class="tabbtn" type="button" role="tab" data-tab="quiz" aria-selected="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 19.5l3.8-.9L19 7.9a2 2 0 0 0-2.8-2.8L5.4 15.7z"/><path d="M13.5 7.5l3 3"/><path d="M4.5 19.5l-1 1"/></svg>
+        <span>آزمون</span>
+      </button>
+      <button class="tabbtn" type="button" role="tab" data-tab="words" aria-selected="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10.2 5.2 7.7 4.7 4.5 5.1v13c3.2-.4 5.7.1 7.5 1.4 1.8-1.3 4.3-1.8 7.5-1.4v-13c-3.2-.4-5.7.1-7.5 1.4z"/><path d="M12 6.5v13"/></svg>
+        <span>لغات</span>
+      </button>
+      <button class="tabbtn" type="button" role="tab" data-tab="stats" aria-selected="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20.5h16"/><path d="M7.5 20v-7.5"/><path d="M12 20V4.5"/><path d="M16.5 20v-5"/></svg>
+        <span>آمار</span>
+      </button>
+    </div>
+  </nav>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</div>
+
+<script src="words.js"></script>
+<script src="audio-map.js"></script>
+<script src="nosrat-lessons.js"></script>
+<audio id="audioSprite" src="audio.mp3" preload="auto" playsinline hidden></audio>
+<audio id="nosratAudio" preload="none" playsinline hidden></audio>
+<script>
+(function () {
+  'use strict';
+
+  /* ======================= data & constants ======================= */
+  var WORDS = (window.WORDS || []).slice().sort(function (a, b) { return a.order - b.order; });
+  var BY_ID = Object.create(null);
+  WORDS.forEach(function (w) { BY_ID[w.id] = w; });
+  var META = window.DUOLINGO_META || { updatedAt: '', streak: 0, section: '', unitTitle: '', totalWords: WORDS.length };
+  var BOX_DAYS = { 1: 1, 2: 3, 3: 7, 4: 14, 5: 30 };
+  var NEW_PER_DAY = 10;
+  var DAY_MS = 86400000;
+  var CATS = ['فعل', 'عدد و زمان', 'غذا و نوشیدنی', 'مکان و سفر', 'لباس و خرید', 'صفت', 'روزمره', 'کشور و ملیت', 'سایر'];
+
+  /* ======================= small helpers ======================= */
+  function $(id) { return document.getElementById(id); }
+  function faDigits(n) { return String(n).replace(/[0-9]/g, function (d) { return '۰۱۲۳۴۵۶۷۸۹'[+d]; }); }
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function pad2(n) { return (n < 10 ? '0' : '') + n; }
+  function todayKey(d) {
+    var x = d ? new Date(d) : new Date();
+    return x.getFullYear() + '-' + pad2(x.getMonth() + 1) + '-' + pad2(x.getDate());
+  }
+  function addDaysStart(n) {
+    var d = new Date(); d.setHours(0, 0, 0, 0); d.setDate(d.getDate() + n); return d.getTime();
+  }
+  function readJSON(key) { try { var s = localStorage.getItem(key); return s ? JSON.parse(s) : null; } catch (e) { return null; } }
+  function writeJSON(key, val) { try { localStorage.setItem(key, JSON.stringify(val)); } catch (e) { /* storage full / blocked */ } }
+  function sget(k) { try { return sessionStorage.getItem(k); } catch (e) { return null; } }
+  function sset(k, v) { try { sessionStorage.setItem(k, v); } catch (e) { /* ignore */ } }
+  function sremove(k) { try { sessionStorage.removeItem(k); } catch (e) { /* ignore */ } }
+  function norm(s) {
+    s = String(s == null ? '' : s).toLowerCase();
+    try { s = s.normalize('NFD').replace(/[\u0300-\u036f]/g, ''); } catch (e) { /* old engine */ }
+    return s.replace(/ي/g, 'ی').replace(/ك/g, 'ک').trim();
+  }
+  function shuffle(a) {
+    for (var i = a.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var t = a[i]; a[i] = a[j]; a[j] = t;
+    }
+    return a;
+  }
+  function faDate(iso) {
+    if (!iso) return '—';
+    try {
+      var d = new Date(iso + 'T12:00:00');
+      if (isNaN(d.getTime())) return iso;
+      return new Intl.DateTimeFormat('fa-IR-u-ca-persian', { day: 'numeric', month: 'long', year: 'numeric' }).format(d);
+    } catch (e) { return iso; }
+  }
+
+  /* ======================= svg bits ======================= */
+  function starSvg(on) {
+    return '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 3.2l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9L6.7 19.7l1.1-6L3.4 9.5l6-.8L12 3.2z" fill="' + (on ? 'currentColor' : 'none') + '" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>';
+  }
+  function speakerSvg(sz) {
+    var s = sz || 20;
+    return '<svg viewBox="0 0 24 24" width="' + s + '" height="' + s + '" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5h3.2L12 5.8v12.4L7.2 14.5H4z"/><path d="M15.5 8.8a4.6 4.6 0 0 1 0 6.4"/><path d="M18.2 6.4a8 8 0 0 1 0 11.2"/></svg>';
+  }
+  function clockSvg() {
+    return '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.6"/><path d="M12 7.4V12l3.2 2"/></svg>';
+  }
+
+  /* ======================= toast ======================= */
+  var toastTimer = null;
+  function showToast(msg, ms) {
+    var t = $('toast');
+    if (!t) return;
+    t.textContent = msg;
+    t.classList.add('show');
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { t.classList.remove('show'); }, ms || 2600);
+  }
+
+  /* ======================= storage: SRS + day stats ======================= */
+  var stateCache = Object.create(null);
+
+  function getState(id) {
+    if (Object.prototype.hasOwnProperty.call(stateCache, id)) return stateCache[id];
+    var s = readJSON('srs_' + id);
+    if (!s || typeof s !== 'object' || !s.b) s = null;
+    stateCache[id] = s;
+    return s;
+  }
+  function setState(id, st) { stateCache[id] = st; writeJSON('srs_' + id, st); }
+  function isFav(id) { try { return localStorage.getItem('fav_' + id) === '1'; } catch (e) { return false; } }
+  function setFav(id, on) {
+    try {
+      if (on) localStorage.setItem('fav_' + id, '1');
+      else localStorage.removeItem('fav_' + id);
+    } catch (e) { /* ignore */ }
+  }
+  function getDay(key) {
+    var rec = readJSON('day_' + key);
+    if (!rec || typeof rec !== 'object') rec = { r: 0, c: 0, nw: 0 };
+    rec.r = rec.r || 0; rec.c = rec.c || 0; rec.nw = rec.nw || 0;
+    return rec;
+  }
+  /* Only ever called from a user tap (rating / quiz answer) — never on load. */
+  function bumpDay(ok, isNew) {
+    var key = todayKey();
+    var rec = getDay(key);
+    rec.r += 1;
+    rec.c += ok ? 1 : 0;
+    rec.nw += isNew ? 1 : 0;
+    writeJSON('day_' + key, rec);
+    updateStudyMeta();
+    return rec;
+  }
+
+  /* Leitner 1–5 + ease. rating: 'again' | 'hard' | 'good' | 'easy'
+     Base intervals: box1=1d, box2=3d, box3=7d, box4=14d, box5=30d; ease (default 2.5)
+     scales the interval so "سخت" shortens and "عالی" lengthens future reviews. */
+  function intervalDaysFor(box, ease, rating) {
+    var base = BOX_DAYS[box] || 1;
+    var e = ease || 2.5;
+    if (rating === 'hard') e = Math.max(1.3, e - 0.15);
+    else if (rating === 'easy') e = Math.min(3.2, e + 0.15);
+    return Math.max(1, Math.round(base * e / 2.5));
+  }
+  function previewRating(st, rating) {
+    var b = st ? st.b : 0;
+    var e = (st && st.e) ? st.e : 2.5;
+    if (rating === 'again') return { b: Math.max(1, b - 1), days: 0 };
+    if (rating === 'hard') return { b: 1, days: intervalDaysFor(1, e, 'hard') };
+    if (rating === 'good') { var nb = Math.min(5, b + 1); return { b: nb, days: intervalDaysFor(nb, e, 'good') }; }
+    var eb = Math.min(5, b + 2); return { b: eb, days: intervalDaysFor(eb, e, 'easy') };
+  }
+  function applyRating(id, rating) {
+    var wasNew = !getState(id);
+    var prev = getState(id);
+    var st = prev ? { b: prev.b, e: prev.e || 2.5, d: prev.d || 0, n: prev.n || 0, l: prev.l || 0, t: prev.t || 0 }
+                  : { b: 0, e: 2.5, d: 0, n: 0, l: 0, t: 0 };
+    var p = previewRating(st, rating);
+    st.b = p.b;
+    st.n += 1;
+    st.t = Date.now();
+    if (rating === 'again') {
+      st.l += 1;
+      st.e = Math.max(1.3, st.e - 0.2);
+      st.d = Date.now();               /* due right away, requeued in the session */
+    } else if (rating === 'hard') {
+      st.e = Math.max(1.3, st.e - 0.15);
+      st.d = addDaysStart(p.days);
+    } else if (rating === 'good') {
+      st.d = addDaysStart(p.days);
+    } else {
+      st.e = Math.min(3.2, st.e + 0.15);
+      st.d = addDaysStart(p.days);
+    }
+    setState(id, st);
+    bumpDay(rating !== 'again', wasNew);
+    return st;
+  }
+
+  function todayQueueIds() {
+    var now = Date.now();
+    var due = [], fresh = [];
+    for (var i = 0; i < WORDS.length; i++) {
+      var w = WORDS[i], st = getState(w.id);
+      if (st) { if (st.d <= now) due.push({ w: w, st: st }); }
+      else fresh.push(w);
+    }
+    due.sort(function (a, b) { return (a.st.b - b.st.b) || (a.st.d - b.st.d) || (a.w.order - b.w.order); });
+    var rec = getDay(todayKey());
+    var allowedNew = Math.max(0, NEW_PER_DAY - rec.nw);
+    var out = [];
+    for (var k = 0; k < due.length; k++) out.push(due[k].w.id);
+    for (var j = 0; j < fresh.length && j < allowedNew; j++) out.push(fresh[j].id);
+    return out;
+  }
+
+  function appStreak() {
+    var d = new Date(); d.setHours(0, 0, 0, 0);
+    if (!getDay(todayKey(d)).r) d.setDate(d.getDate() - 1); /* today not done yet: yesterday's run still counts */
+    var n = 0;
+    while (n < 4000) {
+      if (getDay(todayKey(d)).r > 0) { n += 1; d.setDate(d.getDate() - 1); } else break;
+    }
+    return n;
+  }
+  function totalReviews() {
+    var sum = 0;
+    try {
+      for (var i = 0; i < localStorage.length; i++) {
+        var k = localStorage.key(i);
+        if (k && k.indexOf('day_') === 0) {
+          var rec = readJSON(k);
+          if (rec && rec.r) sum += rec.r;
+        }
+      }
+    } catch (e) { /* ignore */ }
+    return sum;
+  }
+
+  /* ======================= audio: offline Japanese sprite + device TTS fallback ======================= */
+  var AUDIO_MAP = window.AUDIO_MAP || {};
+  var AUDIO_FALLBACK_KANA = { 'は': 'わ', 'を': 'お', 'はちょっと': 'わちょっと', 'さんは': 'さんわ', 'おなまえは': 'おなまえわ' };
+
+  /* Device TTS is only a fallback for a word that has no clip inside audio.mp3. */
+  var Speech = {
+    supported: (typeof window.speechSynthesis !== 'undefined' && typeof window.SpeechSynthesisUtterance !== 'undefined'),
+    jaVoice: null,
+    voiceCount: 0,
+    state: 'checking',   /* checking | ready | no-ja | empty | unsupported */
+    refresh: function () {
+      if (!this.supported) { this.setState('unsupported'); return; }
+      var list = [];
+      try { list = window.speechSynthesis.getVoices() || []; } catch (e) { list = []; }
+      this.voiceCount = list.length;
+      var v = null;
+      for (var i = 0; i < list.length; i++) {
+        if (/^ja([-_]|$)/i.test(list[i].lang || '')) { v = list[i]; break; }
+      }
+      this.jaVoice = v;
+      this.setState(v ? 'ready' : (this.voiceCount > 0 ? 'no-ja' : 'empty'));
+    },
+    setState: function (st) {
+      var changed = (this.state !== st);
+      this.state = st;
+      updateTTSStatus();
+      Sound.applyChip();
+      if (!changed) return;
+      if (!Sound.anySource() && quiz.mode === 'listen') ensureQuizMode();
+      if (ui.tab === 'study') renderStudy();
+      else if (ui.tab === 'quiz') { if (!quiz.q) loadQuestion(false); else renderQuiz(); }
+    },
+    deviceReady: function () { return this.state === 'ready' || this.state === 'no-ja'; },
+    speakText: function (text, rate) {
+      if (!this.deviceReady() || !text) return;
+      try {
+        window.speechSynthesis.cancel();
+        var u = new window.SpeechSynthesisUtterance(text);
+        u.lang = 'ja-JP';
+        u.rate = rate || 1;
+        if (this.jaVoice) u.voice = this.jaVoice;
+        window.speechSynthesis.speak(u);
+      } catch (e) { /* quiet */ }
+    }
+  };
+
+  /* Sound: plays a word's slice [start, end] from the embedded audio.mp3 sprite. */
+  var Sound = {
+    el: null,
+    map: AUDIO_MAP,
+    info: window.AUDIO_INFO || {},
+    token: 0,
+    wantPlaying: false,
+    unlocked: false,
+    _interval: null,
+    _guard: null,
+
+    init: function () {
+      var el = $('audioSprite');
+      if (!el) {
+        el = document.createElement('audio');
+        el.id = 'audioSprite';
+        el.preload = 'auto';
+        el.src = 'audio.mp3';
+        el.setAttribute('playsinline', '');
+        el.hidden = true;
+        document.body.appendChild(el);
+      }
+      this.el = el;
+      try { el.preload = 'auto'; el.load(); } catch (e) { /* ignore */ }
+      var self = this;
+      var unlock = function () { self.unlock(); };
+      document.addEventListener('pointerdown', unlock, true);
+      document.addEventListener('touchstart', unlock, true);
+      el.addEventListener('ended', function () { self.finish(); });
+      el.addEventListener('error', function () { self.updateStatus(); });
+      this.updateStatus();
+      this.applyChip();
+    },
+
+    /* Use a different audio source (e.g. an OTA-updated copy kept in Cache Storage). */
+    setSrc: function (url) {
+      if (!this.el || !url) return;
+      try { this.el.pause(); } catch (e) { /* ignore */ }
+      this.el.setAttribute('src', url);
+      try { this.el.load(); } catch (e) { /* ignore */ }
+    },
+
+    /* First tap anywhere primes the audio element so later programmatic plays
+       (e.g. listening-quiz auto play) are allowed by the mobile WebView. */
+    unlock: function () {
+      if (this.unlocked || !this.el) return;
+      var self = this, el = this.el;
+      this.unlocked = true;
+      var myToken = this.token;
+      var prevVol = 1;
+      try { prevVol = el.volume; el.volume = 0; } catch (e) {}
+      var done = function () {
+        try { el.volume = prevVol; } catch (e) {}
+        if (self.token !== myToken || self.wantPlaying) return;   /* a real play started meanwhile */
+        try { el.pause(); el.currentTime = 0; } catch (e) {}
+      };
+      try {
+        var p = el.play();
+        if (p && p.then) p.then(done).catch(function () { self.unlocked = false; try { el.volume = prevVol; } catch (e) {} });
+        else done();
+      } catch (e) { this.unlocked = false; try { el.volume = prevVol; } catch (e2) {} }
+    },
+
+    coverage: function () {
+      var n = 0;
+      for (var i = 0; i < WORDS.length; i++) {
+        if (Object.prototype.hasOwnProperty.call(this.map, WORDS[i].id)) n += 1;
+      }
+      return n;
+    },
+    hasWord: function (w) {
+      return !!(w && w.id && Object.prototype.hasOwnProperty.call(this.map, w.id));
+    },
+    anySource: function () { return this.coverage() > 0 || Speech.deviceReady(); },
+    canPlay: function (w) { return this.hasWord(w) || Speech.deviceReady(); },
+
+    fallbackText: function (w) {
+      var k = (w && (w.kana || w.jp)) || '';
+      return AUDIO_FALLBACK_KANA[k] || k;
+    },
+
+    clearGuards: function () {
+      if (this._interval) { clearInterval(this._interval); this._interval = null; }
+      if (this._guard) { clearTimeout(this._guard); this._guard = null; }
+    },
+    finish: function () {
+      this.wantPlaying = false;
+      this.clearGuards();
+    },
+    stop: function () {
+      this.token += 1;
+      this.wantPlaying = false;
+      this.clearGuards();
+      if (this.el) { try { this.el.pause(); } catch (e) {} }
+    },
+
+    /* Play a word object (or word id). rate: 1 = normal, 0.7 = slow. */
+    speak: function (w, rate) {
+      var word = (w && typeof w === 'object') ? w : BY_ID[w];
+      rate = rate || 1;
+      if (this.hasWord(word)) { this.playSegment(word.id, rate); return; }
+      if (word && Speech.deviceReady()) { Speech.speakText(this.fallbackText(word), rate); }
+      /* quiet: nothing to play on a device with neither sprite clip nor TTS */
+    },
+
+    playSegment: function (id, rate) {
+      var el = this.el, seg = this.map[id], self = this;
+      if (!el || !seg) return;
+      this.token += 1;
+      var my = this.token;
+      this.wantPlaying = true;
+      this.clearGuards();
+      var start = seg[0], end = seg[1];
+      var begun = false;
+      var begin = function () {
+        if (begun || self.token !== my || !self.el) return;
+        begun = true;
+        var e = self.el;
+        try {
+          e.volume = 1;
+          e.playbackRate = rate;
+          try { e.currentTime = start; } catch (err) { /* ignore */ }
+          var p = e.play();
+          if (p && p.then) p.catch(function () {
+            if (self.token !== my) return;
+            var word = BY_ID[id];
+            if (word && Speech.deviceReady()) Speech.speakText(self.fallbackText(word), rate);
+          });
+        } catch (err) { /* quiet */ }
+        self.wantPlaying = true;
+        /* precise stop at the slice end (timeupdate alone is too coarse) */
+        self._interval = setInterval(function () {
+          if (self.token !== my) { self.clearGuards(); return; }
+          try {
+            if (self.el && self.el.currentTime >= end - 0.01 && !self.el.paused) self.el.pause();
+          } catch (err) {}
+        }, 25);
+        /* hard stop guard in case the element stalls (e.g. play was blocked) */
+        var ms = Math.ceil(((end - start) / rate) * 1000) + 1500;
+        self._guard = setTimeout(function () {
+          if (self.token !== my) return;
+          try { if (self.el) self.el.pause(); } catch (err) {}
+          self.wantPlaying = false;
+          self.clearGuards();
+        }, ms);
+      };
+      if (el.readyState >= 1) {
+        begin();
+      } else {
+        var onMeta = function () {
+          el.removeEventListener('loadedmetadata', onMeta);
+          el.removeEventListener('canplay', onMeta);
+          begin();
+        };
+        el.addEventListener('loadedmetadata', onMeta);
+        el.addEventListener('canplay', onMeta);
+        setTimeout(onMeta, 1800);
+      }
+    },
+
+    applyChip: function () {
+      var chip = $('ttsChip');
+      if (chip) chip.hidden = this.anySource();
+    },
+    updateStatus: function () { updateTTSStatus(); }
+  };
+
+  function updateTTSStatus() {
+    var box = $('ttsStatus');
+    if (!box) return;
+    var total = WORDS.length;
+    var covered = Sound.coverage();
+    var phone = Speech.deviceReady();
+    if (total > 0 && covered >= total) {
+      box.className = 'tts-line ready';
+      box.innerHTML = '<b>وضعیت صدا:</b> صدای واقعی ژاپنی داخل اپ آماده است: ' + faDigits(covered) + ' از ' + faDigits(total) + ' لغت · آفلاین و بدون نیاز به TTS گوشی';
+    } else if (covered > 0) {
+      box.className = 'tts-line ready';
+      box.innerHTML = '<b>وضعیت صدا:</b> صدای واقعی ژاپنی برای ' + faDigits(covered) + ' از ' + faDigits(total) + ' لغت داخل اپ آماده است · آفلاین' + (phone ? '؛ لغت‌های بدون فایل با گفتار گوشی خوانده می‌شوند.' : '؛ برای لغت‌های تازه هنوز فایل صوتی ساخته نشده.');
+    } else if (phone) {
+      box.className = 'tts-line';
+      box.innerHTML = '<b>وضعیت صدا:</b> با موتور گفتار گوشی خوانده می‌شود (فایل صوتی داخل اپ یافت نشد).';
+    } else {
+      box.className = 'tts-line warn';
+      box.innerHTML = '<b>وضعیت صدا:</b> پخش صوتی در این مرورگر در دسترس نیست؛ با تلفظ هجی‌شده تمرین کن.';
+    }
+  }
+
+  /* ======================= UI state ======================= */
+  var ui = {
+    tab: sget('ui_tab') || 'study',
+    spell: sget('ui_spell') !== '0',   /* English-letter spelling is ON by default */
+    script: sget('ui_script') === '1',
+    kana: sget('ui_kana') === '1'
+  };
+  if (['study', 'nosrat', 'quiz', 'words', 'stats'].indexOf(ui.tab) < 0) ui.tab = 'study';
+
+  /* ======================= STUDY (SRS session) ======================= */
+  var sess = { ids: [], pos: 0, flipped: false, done: 0, focus: null };
+  /* Which Leitner box the study queue is filtered to: 'today' (smart review) or '1'..'5'. */
+  var boxFilter = (function () {
+    var v = sget('sess_box');
+    return (v === '1' || v === '2' || v === '3' || v === '4' || v === '5') ? v : 'today';
+  })();
+
+  /* Same count as «توزیع جعبه‌های لایتنر» in the stats tab, read from the srs_* saved values. */
+  function boxCounts() {
+    var counts = { n: 0, 1: 0, 2: 0, 3: 0, 4: 0, 5: 0 };
+    for (var i = 0; i < WORDS.length; i++) {
+      var st = getState(WORDS[i].id);
+      if (!st) counts.n += 1; else counts[st.b] = (counts[st.b] || 0) + 1;
+    }
+    return counts;
+  }
+  /* Every card inside one box, the most overdue first. */
+  function boxQueueIds(box) {
+    var list = [];
+    for (var i = 0; i < WORDS.length; i++) {
+      var w = WORDS[i], st = getState(w.id);
+      if (st && st.b === box) list.push({ w: w, st: st });
+    }
+    list.sort(function (a, b) { return (a.st.d - b.st.d) || (a.w.order - b.w.order); });
+    var out = [];
+    for (var k = 0; k < list.length; k++) out.push(list[k].w.id);
+    return out;
+  }
+  function setBoxFilter(v) {
+    if (['today', '1', '2', '3', '4', '5'].indexOf(v) < 0) v = 'today';
+    boxFilter = v;
+    sset('sess_box', v);
+    sremove('sess_focus');
+    startSession();
+  }
+
+  function startSession() {
+    var focus = sget('sess_focus');
+    if (focus && BY_ID[focus]) { sess.ids = [focus]; sess.focus = focus; }
+    else if (boxFilter !== 'today') { sess.ids = boxQueueIds(+boxFilter); sess.focus = null; }
+    else { sess.ids = todayQueueIds(); sess.focus = null; }
+    sess.pos = 0; sess.flipped = false; sess.done = 0;
+    renderStudy();
+  }
+  function currentWord() { return sess.pos < sess.ids.length ? BY_ID[sess.ids[sess.pos]] : null; }
+
+  function updateStudyMeta() {
+    var rec = getDay(todayKey());
+    var pill = $('todayPill');
+    if (pill) pill.textContent = 'امروز: ' + faDigits(rec.r) + ' مرور';
+    var kb = $('tgKana'), scb = $('tgScript'), sb = $('tgSpell');
+    function setTg(el, on) { if (el) { el.setAttribute('aria-pressed', on ? 'true' : 'false'); el.classList.toggle('on', on); } }
+    setTg(kb, ui.kana); setTg(scb, ui.script); setTg(sb, ui.spell);
+    var hc = $('headStreak');
+    if (hc) hc.innerHTML = '<span class="dot"></span>' + faDigits(META.streak || 0) + ' روز';
+    var hw = $('headWords'); if (hw) hw.textContent = faDigits(WORDS.length);
+    var fw = $('footWords'); if (fw) fw.textContent = faDigits(WORDS.length);
+  }
+  function updateStudyBar(done, remaining, finished, label) {
+    var bar = $('studyBar'), txt = $('studyProgress');
+    var total = done + remaining;
+    var pct = finished ? 100 : (total ? Math.round(done * 100 / total) : 0);
+    if (bar) bar.style.width = pct + '%';
+    if (txt) txt.textContent = label || ((finished || remaining <= 0) ? 'تمام شد' : faDigits(done) + ' از ' + faDigits(total) + ' کارت');
+  }
+
+  /* The 5-box strip at the top of the study tab: one tile per box + the «امروز» smart review.
+     Also paints the stacked Leitner rail (new + boxes 1..5) and each tile's mini meter. */
+  function renderBoxStrip() {
+    var strip = $('boxStrip');
+    if (!strip) return;
+    var counts = boxCounts();
+    var qn = todayQueueIds().length;
+    var total = WORDS.length || 1;
+    var maxCount = 1;
+    ['1', '2', '3', '4', '5'].forEach(function (k) { if ((counts[k] || 0) > maxCount) maxCount = counts[k] || 0; });
+    var tiles = strip.querySelectorAll('.box-tile');
+    for (var i = 0; i < tiles.length; i++) {
+      var b = tiles[i].getAttribute('data-box');
+      var on = (b === boxFilter);
+      tiles[i].classList.toggle('on', on);
+      tiles[i].setAttribute('aria-pressed', on ? 'true' : 'false');
+      var cEl = tiles[i].querySelector('.bt-count');
+      var pct = 0;
+      if (b === 'today') {
+        if (cEl) cEl.textContent = faDigits(qn);
+        tiles[i].setAttribute('aria-label', 'امروز — مرور هوشمند امروز، ' + faDigits(qn) + ' کارت در صف');
+        pct = Math.round(qn * 100 / total);
+      } else {
+        var c = counts[b] || 0;
+        if (cEl) cEl.textContent = faDigits(c);
+        tiles[i].setAttribute('aria-label', 'جعبه ' + faDigits(b) + ' — ' + faDigits(BOX_DAYS[+b]) + ' روز، ' + faDigits(c) + ' کارت');
+        pct = Math.round(c * 100 / maxCount);
+      }
+      tiles[i].style.setProperty('--p', Math.max(0, Math.min(100, pct)) + '%');
+    }
+    var rail = $('leitnerRail');
+    if (rail) {
+      var segs = [['new', counts.n || 0], ['1', counts[1] || 0], ['2', counts[2] || 0], ['3', counts[3] || 0], ['4', counts[4] || 0], ['5', counts[5] || 0]];
+      var html = '';
+      for (var k = 0; k < segs.length; k++) {
+        var cnt = segs[k][1];
+        if (!cnt) continue;
+        var w = Math.max(3, Math.round(cnt * 100 / total));
+        html += '<span class="lr-' + segs[k][0] + '" style="width:' + w + '%"></span>';
+      }
+      rail.innerHTML = html;
+    }
+    var sub = $('leitnerSub');
+    if (sub) {
+      var mastered = (counts[4] || 0) + (counts[5] || 0);
+      sub.textContent = 'مسلط: ' + faDigits(mastered) + ' از ' + faDigits(WORDS.length) + ' · جدید: ' + faDigits(counts.n || 0);
+    }
+  }
+
+  function renderStudy() {
+    var deck = $('studyDeck'), rateRow = $('rateRow'), revealRow = $('revealRow'), empty = $('studyEmpty');
+    updateStudyMeta();
+    renderBoxStrip();
+    var w = currentWord();
+    if (!w) {
+      deck.hidden = true; rateRow.hidden = true; revealRow.hidden = true; empty.hidden = false;
+      renderStudyEmpty();
+      var emptyBox = (boxFilter !== 'today' && sess.ids.length === 0);
+      updateStudyBar(0, 0, !emptyBox, emptyBox ? 'خالی' : '');
+      return;
+    }
+    empty.hidden = true; deck.hidden = false;
+    var st = getState(w.id);
+    var boxLabel = st ? 'جعبهٔ ' + faDigits(st.b) : 'لغت جدید';
+    var starOn = isFav(w.id);
+    var star = '<button type="button" class="star-btn" data-star="' + esc(w.id) + '" aria-label="' + (starOn ? 'حذف از نشانه‌دار' : 'نشان‌کردن این لغت') + '" aria-pressed="' + (starOn ? 'true' : 'false') + '">' + starSvg(starOn) + '</button>';
+    var audio = Sound.canPlay(w) ? ('<div class="audio-row">' +
+                '<button type="button" class="audio-btn" data-speak="' + esc(w.id) + '" data-speed="1">' + speakerSvg() + '<span>گوش بده</span></button>' +
+                '<button type="button" class="audio-btn slow" data-speak="' + esc(w.id) + '" data-speed="0.7">' + clockSvg() + '<span>آرام ۰.۷×</span></button>' +
+                '</div>') : '';
+    var top = '<div class="card-top"><div class="chips-mini"><span class="chip cat">' + esc(w.cat) + '</span><span class="chip box">' + boxLabel + '</span></div>' + star + '</div>';
+    var html;
+    if (!sess.flipped) {
+      var front = ui.spell
+        ? '<div class="spell-big" dir="ltr">' + esc(w.spell) + '</div>' +
+          '<div class="romaji-plain" dir="ltr">' + esc(w.romaji) + '</div>' +
+          (ui.script
+            ? '<div class="jp-mid" lang="ja" dir="ltr">' + esc(w.jp) + '</div>'
+            : '<div class="jp-subtle" lang="ja" dir="ltr">' + esc(w.jp) + '</div>')
+        : '<div class="jp-big" lang="ja" dir="ltr">' + esc(w.jp) + '</div>' +
+          '<div class="romaji-line" dir="ltr">' + esc(w.romaji) + '</div>';
+      if (ui.kana) front += '<div class="kana-line" lang="ja" dir="ltr">' + esc(w.kana) + '</div>';
+      html = top +
+        '<div class="card-center front">' + front + audio + '</div>' +
+        '<div class="card-hint">برای دیدن معنی، روی کارت بزن</div>';
+    } else {
+      html = top +
+        '<div class="card-center back">' +
+          '<div class="spell-mid" dir="ltr">' + esc(w.spell) + '</div>' +
+          '<div class="romaji-plain" dir="ltr">' + esc(w.romaji) + '</div>' +
+          '<div class="rule" aria-hidden="true"></div>' +
+          '<div class="fa-meaning">' + esc(w.fa) + '</div>' +
+          '<div class="en-line" dir="ltr">' + esc(w.en) + '</div>' +
+          '<div class="back-jp-row"><span class="jp-subtle" lang="ja" dir="ltr">' + esc(w.jp) + '</span>' +
+            (w.kana && w.kana !== w.jp ? '<span class="kana-subtle" lang="ja" dir="ltr">' + esc(w.kana) + '</span>' : '') + '</div>' +
+          audio +
+        '</div>' +
+        '<div class="card-hint">چقدر یادت بود؟ یکی از گزینه‌ها را بزن</div>';
+    }
+    deck.innerHTML = html;
+    deck.classList.remove('flip-in');
+    void deck.offsetWidth;
+    deck.classList.add('flip-in');
+    deck.setAttribute('role', 'button');
+    deck.setAttribute('tabindex', '0');
+    deck.setAttribute('aria-label', sess.flipped ? ('پشت کارت: ' + w.fa + '. برای برگشتن به رو بزن') : ('کارت لغت ' + w.spell + ' (' + w.romaji + '). برای دیدن معنی بزن'));
+    revealRow.hidden = sess.flipped;
+    rateRow.hidden = !sess.flipped;
+    if (sess.flipped) {
+      var pg = previewRating(st, 'good'), pe = previewRating(st, 'easy');
+      var gs = $('rateGoodSub'), es = $('rateEasySub');
+      if (gs) gs.textContent = faDigits(pg.days) + ' روز';
+      if (es) es.textContent = faDigits(pe.days) + ' روز';
+    }
+    updateStudyBar(sess.done, sess.ids.length - sess.pos, false);
+  }
+
+  function renderStudyEmpty() {
+    var el = $('studyEmpty');
+    if (boxFilter !== 'today') {
+      var bn = faDigits(boxFilter);
+      var boxEmpty = sess.ids.length === 0;
+      el.innerHTML =
+        '<div class="empty-stamp" aria-hidden="true">' + (boxEmpty ? '箱' : '済') + '</div>' +
+        '<h2>' + (boxEmpty ? 'این جعبه فعلاً خالی است' : 'مرور جعبهٔ ' + bn + ' تمام شد') + '</h2>' +
+        '<p class="empty-sub">' + (boxEmpty
+          ? 'کارت‌ها با هر مرور درست به جعبه‌های بالاتر می‌روند و اینجا جمع می‌شوند.'
+          : 'کارت‌های جعبهٔ ' + bn + ' را مرور کردی؛ کارت‌هایی که درست جواب دادی به جعبهٔ بالاتر رفتند.') + '</p>' +
+        '<div class="empty-actions">' +
+          '<button type="button" class="btn primary" data-box-back="today">برگشت به مرور امروز</button>' +
+        '</div>';
+      return;
+    }
+    var rec = getDay(todayKey());
+    var qlen = todayQueueIds().length;
+    el.innerHTML =
+      '<div class="empty-stamp" aria-hidden="true">済</div>' +
+      '<h2>مرور امروز تمام شد</h2>' +
+      '<p class="empty-sub">امروز ' + faDigits(rec.r) + ' مرور انجام دادی. ' +
+        (qlen ? faDigits(qlen) + ' کارت دیگر در صف است.' : 'کارتِ دیگری در صف امروز نیست؛ لغات جدید فردا (حداکثر ' + faDigits(NEW_PER_DAY) + ' در روز) به صف اضافه می‌شوند.') +
+      '</p>' +
+      '<div class="empty-actions">' +
+        '<button type="button" class="btn primary" data-goto="quiz">برو به آزمون</button>' +
+        '<button type="button" class="btn" data-goto="words">دیدن همهٔ لغت‌ها</button>' +
+      '</div>';
+  }
+
+  function flipCard() {
+    if (!currentWord()) return;
+    sess.flipped = !sess.flipped;
+    renderStudy();
+  }
+  function rateCurrent(rating) {
+    var w = currentWord();
+    if (!w) return;
+    var wasFocus = (sess.focus === w.id);
+    applyRating(w.id, rating);
+    if (wasFocus) {
+      sremove('sess_focus');
+      startSession();
+      if (sess.ids.length) showToast('تمرین همان لغت تمام شد؛ برگشتی به مرور امروز.', 1800);
+      return;
+    }
+    sess.pos += 1;
+    if (rating === 'again') {
+      var at = Math.min(sess.ids.length, sess.pos + 2);
+      sess.ids.splice(at, 0, w.id);
+    }
+    sess.done += 1;
+    sess.flipped = false;
+    renderStudy();
+  }
+  function toggleFav(id) {
+    var on = !isFav(id);
+    setFav(id, on);
+    showToast(on ? 'به نشانه‌دارها اضافه شد' : 'از نشانه‌دارها برداشته شد', 1500);
+    return on;
+  }
+
+  /* ======================= QUIZ ======================= */
+  var quiz = {
+    mode: sget('quiz_mode') || 'jp2fa',
+    q: null, answered: false, bag: [], lastId: null, n: 0, ok: 0
+  };
+  if (['jp2fa', 'fa2jp', 'listen'].indexOf(quiz.mode) < 0) quiz.mode = 'jp2fa';
+
+  function buildQuizBag() {
+    var now = Date.now();
+    var due = [], weak = [], rest = [];
+    for (var i = 0; i < WORDS.length; i++) {
+      var w = WORDS[i], st = getState(w.id);
+      if (st && st.d <= now) due.push(w.id);
+      else if (st && st.b <= 2) weak.push(w.id);
+      else rest.push(w.id);
+    }
+    shuffle(due); shuffle(weak); shuffle(rest);
+    return rest.concat(weak, due); /* pop() serves due cards first */
+  }
+  function ensureQuizMode() {
+    if (quiz.mode === 'listen' && !Sound.anySource()) {
+      quiz.mode = 'jp2fa';
+      sset('quiz_mode', quiz.mode);
+      quiz.q = null; quiz.answered = false; quiz.bag = []; quiz.lastId = null;
+    }
+  }
+  function buildOptions(w, mode) {
+    var fa2jp = (mode === 'fa2jp');
+    var answer = fa2jp ? w.jp : w.fa;
+    var same = [], other = [];
+    for (var i = 0; i < WORDS.length; i++) {
+      var x = WORDS[i];
+      if (x.id === w.id) continue;
+      if (fa2jp) {
+        if (x.jp === answer || x.spell === w.spell) continue; /* same word / same-looking spelling (e.g. 何時 / なんじ) */
+      } else {
+        if (x.fa === answer) continue; /* avoids duplicate-meaning words (e.g. 日本 / にほん) */
+      }
+      (x.cat === w.cat ? same : other).push(x);
+    }
+    shuffle(same); shuffle(other);
+    var pool = same.concat(other);
+    var opts = [], used = Object.create(null);
+    used[fa2jp ? w.spell : w.fa] = true;
+    for (var k = 0; k < pool.length && opts.length < 3; k++) {
+      var key = fa2jp ? pool[k].spell : pool[k].fa;
+      if (!used[key]) { used[key] = true; opts.push(pool[k]); }
+    }
+    opts.push(w);
+    return shuffle(opts);
+  }
+  function loadQuestion(speakNow) {
+    if (!quiz.bag.length) quiz.bag = buildQuizBag();
+    if (quiz.bag.length > 1 && quiz.bag[quiz.bag.length - 1] === quiz.lastId) {
+      var t = quiz.bag[quiz.bag.length - 1];
+      quiz.bag[quiz.bag.length - 1] = quiz.bag[quiz.bag.length - 2];
+      quiz.bag[quiz.bag.length - 2] = t;
+    }
+    var id = quiz.bag.pop();
+    quiz.lastId = id;
+    var w = BY_ID[id];
+    if (!w) { quiz.q = null; renderQuiz(); return; }
+    var opts = buildOptions(w, quiz.mode);
+    var correct = 0;
+    for (var oi = 0; oi < opts.length; oi++) { if (opts[oi].id === w.id) { correct = oi; break; } }
+    quiz.q = { w: w, opts: opts, correct: correct, chosen: -1 };
+    quiz.answered = false;
+    renderQuiz();
+    if (quiz.mode === 'listen' && speakNow !== false && Sound.canPlay(w)) {
+      setTimeout(function () {
+        if (quiz.q && quiz.q.w === w && !quiz.answered) Sound.speak(w, 1);
+      }, 320);
+    }
+  }
+  function renderQuiz() {
+    var box = $('quizCard');
+    if (!box) return;
+    $('qOk').textContent = faDigits(quiz.ok);
+    $('qN').textContent = faDigits(quiz.n);
+    $('qAcc').textContent = quiz.n ? ('دقت: ' + faDigits(Math.round(quiz.ok * 100 / quiz.n)) + '٪') : 'دقت: —';
+    var segs = document.querySelectorAll('.segbtn');
+    for (var s = 0; s < segs.length; s++) {
+      var on = segs[s].getAttribute('data-qmode') === quiz.mode;
+      segs[s].setAttribute('aria-pressed', on ? 'true' : 'false');
+      segs[s].classList.toggle('on', on);
+    }
+    var q = quiz.q;
+    if (!q) { box.innerHTML = '<div class="word-empty">لغتی برای آزمون پیدا نشد.</div>'; return; }
+    var w = q.w, answered = quiz.answered;
+    var listenNoTTS = (quiz.mode === 'listen' && !Sound.canPlay(w));
+    var label = quiz.mode === 'jp2fa' ? 'معنی این لغت کدام است؟'
+              : quiz.mode === 'fa2jp' ? 'کدام کلمهٔ ژاپنی این معنی را دارد؟'
+              : listenNoTTS ? 'هجی این کلمه را بخوان و معنی‌اش را انتخاب کن'
+              : 'چه کلمه‌ای شنیدی؟ معنی‌اش کدام است؟';
+    var promptHtml = '';
+    if (quiz.mode === 'jp2fa' || listenNoTTS) {
+      promptHtml = '<div class="q-prompt q-prompt-spell" data-wid="' + esc(w.id) + '">' +
+          '<div class="spell-big" dir="ltr">' + esc(w.spell) + '</div>' +
+          '<div class="romaji-plain" dir="ltr">' + esc(w.romaji) + '</div>' +
+          '<div class="jp-subtle" lang="ja" dir="ltr">' + esc(w.jp) + '</div>' +
+        '</div>';
+      if (listenNoTTS) promptHtml += '<div class="listen-note">پخش صوتی در این مرورگر در دسترس نیست؛ به‌جای صدا، هجی کلمه را بخوان.</div>';
+    } else if (quiz.mode === 'fa2jp') {
+      promptHtml = '<div class="q-prompt fa-prompt" data-wid="' + esc(w.id) + '">' + esc(w.fa) + '</div>';
+    } else {
+      promptHtml = '<div class="q-prompt listen-prompt">' +
+        '<button type="button" class="listen-big" data-qspeak="1" aria-label="پخش دوبارهٔ صدا">' + speakerSvg(36) + '<span>بشنو</span></button>' +
+        '<button type="button" class="audio-btn slow" data-qspeak="0.7">' + clockSvg() + '<span>آرام ۰.۷×</span></button></div>';
+    }
+    /* گوش بده button: visible before answering in ژاپنی ← فارسی (the word is already shown),
+       but hidden before answering in فارسی ← ژاپنی so it cannot give the answer away. */
+    if (quiz.mode === 'jp2fa' && Sound.canPlay(w)) {
+      promptHtml += '<div class="q-audio"><button type="button" class="audio-btn" data-qspeak="1">' + speakerSvg() + '<span>گوش بده</span></button>' +
+        '<button type="button" class="audio-btn slow" data-qspeak="0.7">' + clockSvg() + '<span>آرام ۰.۷×</span></button></div>';
+    }
+    var isJpOpts = (quiz.mode === 'fa2jp');
+    var optsHtml = '';
+    for (var i = 0; i < q.opts.length; i++) {
+      var opt = q.opts[i];
+      var cls = 'opt-btn';
+      var dis = '';
+      if (answered) {
+        if (i === q.correct) cls += ' correct';
+        else if (i === q.chosen) cls += ' wrong';
+        dis = ' disabled';
+      }
+      if (isJpOpts) {
+        optsHtml += '<button type="button" class="' + cls + ' opt-jp" data-opt="' + i + '"' + dis + '>' +
+          '<span class="opt-spell" dir="ltr">' + esc(opt.spell) + '</span>' +
+          '<span class="opt-jp-sub" lang="ja" dir="ltr">' + esc(opt.jp) + '</span></button>';
+      } else {
+        optsHtml += '<button type="button" class="' + cls + '" data-opt="' + i + '"' + dis + '>' + esc(opt.fa) + '</button>';
+      }
+    }
+    var fb = '';
+    if (answered) {
+      var ok = q.chosen === q.correct;
+      fb = '<div class="feedback ' + (ok ? 'ok' : 'bad') + '" role="status">' +
+          '<div class="fb-stamp" aria-hidden="true">' + (ok ? '正' : '誤') + '</div>' +
+          '<div class="fb-body">' +
+            '<div class="fb-title">' + (ok ? 'درست بود!' : 'درست نبود') + '</div>' +
+            '<div class="fb-word"><span class="fb-spell" dir="ltr">' + esc(w.spell) + '</span>' +
+              '<span class="fb-romaji" dir="ltr">' + esc(w.romaji) + '</span>' +
+              '<span class="fb-jp" lang="ja" dir="ltr">' + esc(w.jp) + '</span>' +
+              (w.kana && w.kana !== w.jp ? '<span class="fb-kana" lang="ja" dir="ltr">' + esc(w.kana) + '</span>' : '') + '</div>' +
+            '<div class="fb-fa">' + esc(w.fa) + '<span class="fb-en" dir="ltr">' + esc(w.en) + '</span></div>' +
+            (Sound.canPlay(w) ? ('<div class="audio-row">' +
+              '<button type="button" class="audio-btn" data-qspeak="1">' + speakerSvg() + '<span>گوش بده</span></button>' +
+              '<button type="button" class="audio-btn slow" data-qspeak="0.7">' + clockSvg() + '<span>آرام ۰.۷×</span></button>' +
+              '</div>') : '') +
+          '</div>' +
+        '</div>' +
+        '<button type="button" class="next-btn" data-next="1">سؤال بعدی</button>';
+    }
+    box.innerHTML = '<div class="q-label">' + label + '</div>' + promptHtml +
+      '<div class="q-options">' + optsHtml + '</div>' + fb;
+  }
+  function answerQuiz(i) {
+    var q = quiz.q;
+    if (!q || quiz.answered) return;
+    if (i < 0 || i >= q.opts.length) return;
+    quiz.answered = true;
+    q.chosen = i;
+    var ok = (i === q.correct);
+    quiz.n += 1;
+    if (ok) quiz.ok += 1;
+    applyRating(q.w.id, ok ? 'good' : 'again'); /* SRS updates automatically */
+    renderQuiz();
+  }
+
+  /* ======================= DICTIONARY ======================= */
+  var wordFilter = 'all';
+  var wordQuery = '';
+  var expandedId = null;
+  var FILTERS = [
+    { k: 'all', label: 'همه' },
+    { k: 'today', label: 'مرور امروز' },
+    { k: 'new', label: 'جدیدترین‌ها' },
+    { k: 'weak', label: 'ضعیف‌ها' },
+    { k: 'star', label: 'نشانه‌دار' },
+    { k: 'mastered', label: 'مسلط' }
+  ];
+
+  function boxInfo(w) {
+    var st = getState(w.id);
+    if (!st) return { cls: 'new', label: 'جدید' };
+    if (st.d <= Date.now()) return { cls: 'due', label: 'جعبهٔ ' + faDigits(st.b) };
+    return { cls: 'box', label: 'جعبهٔ ' + faDigits(st.b) };
+  }
+  function dueText(st) {
+    if (!st) return 'هنوز مرور نشده';
+    if (st.d <= Date.now()) return 'امروز نوبت مرور است';
+    var remain = st.d - Date.now();
+    var days = Math.max(1, Math.ceil(remain / DAY_MS));
+    return 'مرور بعدی: ' + faDigits(days) + ' روز دیگر (جعبهٔ ' + faDigits(st.b) + ')';
+  }
+  function matchesFilter(w, todaySet) {
+    var st = getState(w.id);
+    if (wordFilter === 'today') return todaySet[w.id] === true;
+    if (wordFilter === 'new') return w.order < 30;
+    if (wordFilter === 'weak') return !!st && st.b <= 2;
+    if (wordFilter === 'star') return isFav(w.id);
+    if (wordFilter === 'mastered') return !!st && st.b >= 4;
+    return true;
+  }
+  function matchesQuery(w, q) {
+    if (!q) return true;
+    var q2 = q.replace(/[\s-]+/g, '');
+    return norm(w.jp).indexOf(q) >= 0 || norm(w.kana).indexOf(q) >= 0 || norm(w.romaji).indexOf(q) >= 0 ||
+           norm(w.spell).indexOf(q) >= 0 || (q2 && norm(w.spell).replace(/[\s-]+/g, '').indexOf(q2) >= 0) ||
+           norm(w.fa).indexOf(q) >= 0 || norm(w.en).indexOf(q) >= 0 || norm(w.cat).indexOf(q) >= 0;
+  }
+  function updateSearchClear() {
+    var b = $('wordClear');
+    if (b) b.hidden = !wordQuery;
+  }
+  function renderChips() {
+    var box = $('wordChips');
+    if (!box) return;
+    box.innerHTML = FILTERS.map(function (f) {
+      var on = wordFilter === f.k;
+      return '<button type="button" class="chip-btn' + (on ? ' on' : '') + '" data-filter="' + f.k + '" aria-pressed="' + (on ? 'true' : 'false') + '">' + f.label + '</button>';
+    }).join('');
+  }
+  function renderWords() {
+    renderChips();
+    var q = norm(wordQuery);
+    var todaySet = Object.create(null);
+    todayQueueIds().forEach(function (id) { todaySet[id] = true; });
+    var list = [];
+    for (var i = 0; i < WORDS.length; i++) {
+      var w = WORDS[i];
+      if (matchesFilter(w, todaySet) && matchesQuery(w, q)) list.push(w);
+    }
+    $('wordCount').textContent = faDigits(list.length) + ' از ' + faDigits(WORDS.length) + ' لغت';
+    var box = $('wordList');
+    if (!list.length) {
+      box.innerHTML = '<li class="word-empty">لغتی با این جست‌وجو یا فیلتر پیدا نشد.</li>';
+      return;
+    }
+    var html = '';
+    for (var j = 0; j < list.length; j++) {
+      var x = list[j];
+      var st = getState(x.id);
+      var bi = boxInfo(x);
+      var fav = isFav(x.id);
+      var open = (expandedId === x.id);
+      html += '<li class="word-card' + (open ? ' open' : '') + '" data-wid="' + esc(x.id) + '">' +
+        '<div class="word-head">' +
+          '<button type="button" class="word-main" data-word="' + esc(x.id) + '" aria-expanded="' + (open ? 'true' : 'false') + '">' +
+            '<span class="word-top"><span class="word-spell" dir="ltr">' + esc(x.spell) + '</span>' +
+              '<span class="word-jp-muted" lang="ja" dir="ltr">' + esc(x.jp) + '</span></span>' +
+            '<span class="word-sub"><span class="word-fa">' + esc(x.fa) + '</span>' +
+              '<span class="word-romaji" dir="ltr">' + esc(x.romaji) + '</span></span>' +
+          '</button>' +
+          '<span class="word-box ' + bi.cls + '">' + bi.label + '</span>' +
+          '<button type="button" class="star-btn" data-star="' + esc(x.id) + '" aria-label="' + (fav ? 'حذف از نشانه‌دار' : 'نشان‌کردن این لغت') + '" aria-pressed="' + (fav ? 'true' : 'false') + '">' + starSvg(fav) + '</button>' +
+        '</div>';
+      if (open) {
+        var aud = Sound.canPlay(x)
+          ? '<button type="button" class="audio-btn" data-speak="' + esc(x.id) + '" data-speed="1">' + speakerSvg() + '<span>گوش بده</span></button>' +
+            '<button type="button" class="audio-btn slow" data-speak="' + esc(x.id) + '" data-speed="0.7">' + clockSvg() + '<span>آرام ۰.۷×</span></button>'
+          : '';
+        html += '<div class="word-detail">' +
+          '<div class="wd-row"><span class="wd-key">وضعیت</span><span class="wd-val">' + esc(dueText(st)) +
+            (st ? (' · ' + faDigits(st.n) + ' مرور' + (st.l ? ' · ' + faDigits(st.l) + ' بار دوباره' : '')) : '') + '</span></div>' +
+          '<div class="wd-row"><span class="wd-key">هجی انگلیسی</span><span class="wd-val spell-inline" dir="ltr">' + esc(x.spell) + '</span></div>' +
+          '<div class="wd-row"><span class="wd-key">روماجی</span><span class="wd-val romaji-line" dir="ltr">' + esc(x.romaji) + '</span></div>' +
+          '<div class="wd-row"><span class="wd-key">ژاپنی</span><span class="wd-val" lang="ja" dir="ltr">' + esc(x.jp) + (x.kana && x.kana !== x.jp ? ' · ' + esc(x.kana) : '') + '</span></div>' +
+          '<div class="wd-row"><span class="wd-key">انگلیسی</span><span class="wd-val" dir="ltr">' + esc(x.en) + '</span></div>' +
+          '<div class="wd-row"><span class="wd-key">دسته</span><span class="wd-val">' + esc(x.cat) + '</span></div>' +
+          '<div class="wd-actions">' +
+            aud +
+            '<button type="button" class="btn practice" data-practice="' + esc(x.id) + '">تمرین همین لغت</button>' +
+          '</div>' +
+        '</div>';
+      }
+      html += '</li>';
+    }
+    box.innerHTML = html;
+  }
+  function practiceWord(id) {
+    if (!BY_ID[id]) return;
+    sset('sess_focus', id);
+    boxFilter = 'today'; sset('sess_box', 'today');
+    showTab('study');
+    startSession();
+    showToast('تمرین همین لغت شروع شد', 1700);
+  }
+
+  /* ======================= STATS ======================= */
+  function renderStats() {
+    $('stDuoStreak').textContent = faDigits(META.streak || 0);
+    $('stDuoWords').textContent = faDigits(META.totalWords || WORDS.length);
+    $('stDuoSection').textContent = META.section || '—';
+    $('stDuoUnit').textContent = META.unitTitle || '';
+    var ds = META.updatedAt || '';
+    $('stSyncDate').textContent = faDate(ds);
+    $('stSyncDate').title = ds;
+    var iso = $('stSyncIso');
+    if (iso) iso.textContent = ds || '—';
+    var counts = boxCounts();
+    var maxCount = 0;
+    Object.keys(counts).forEach(function (k) { if (counts[k] > maxCount) maxCount = counts[k]; });
+    var rows = [
+      ['n', 'جدید', 'var(--gold)'],
+      ['1', 'جعبهٔ ۱ — ۱ روز', 'var(--shu)'],
+      ['2', 'جعبهٔ ۲ — ۳ روز', 'var(--shu-2)'],
+      ['3', 'جعبهٔ ۳ — ۷ روز', 'var(--aizome-2)'],
+      ['4', 'جعبهٔ ۴ — ۱۴ روز', 'var(--aizome)'],
+      ['5', 'جعبهٔ ۵ — ۳۰ روز', 'var(--aizome-3)']
+    ];
+    var bh = '';
+    rows.forEach(function (r) {
+      var c = counts[r[0]] || 0;
+      var pct = maxCount ? Math.round(c * 100 / maxCount) : 0;
+      bh += '<div class="bar-row">' +
+        '<div class="bar-head"><span class="bar-label">' + r[1] + '</span><span class="bar-count">' + faDigits(c) + '</span></div>' +
+        '<div class="bar-track"><div class="bar-fill" style="width:' + pct + '%;background:' + r[2] + '"></div></div>' +
+        '</div>';
+    });
+    $('boxBars').innerHTML = bh;
+    var rec = getDay(todayKey());
+    $('stToday').textContent = faDigits(rec.r);
+    $('stAcc').textContent = rec.r ? (faDigits(Math.round(rec.c * 100 / rec.r)) + '٪') : '—';
+    $('stAppStreak').textContent = faDigits(appStreak());
+    $('stTotal').textContent = faDigits(totalReviews());
+    $('stNewToday').textContent = faDigits(rec.nw);
+    if (OTA && OTA.renderStats) OTA.renderStats();
+    updateTTSStatus();
+  }
+
+  /* ======================= NOSRAT audio course (v2 — آرام و عمیق) ======================= */
+  var NS_PHASES = {
+    intro: 'شروع درس', dialogue: 'گفت‌وگو', teach: 'گوش بده', repeat: 'تکرار کن',
+    recall: 'حالا تو بگو!', answer: 'جواب درست', outro: 'پایان درس'
+  };
+  var NS_HINTS = {
+    intro: 'فقط گوش کن؛ لازم نیست چیزی بگویی.',
+    dialogue: 'فقط گوش کن.',
+    teach: 'آرام گوش کن؛ اول بخش‌بخش از آخر، بعد کامل.',
+    repeat: 'بعد از بوق، با صدای بلند تکرار کن.',
+    recall: 'بعد از بوق، جواب را به ژاپنی بگو.',
+    answer: 'جواب درست را با صدای بلند تکرار کن.',
+    outro: ''
+  };
+  var NS_SPEAKER_F = 'نانامی', NS_SPEAKER_M = 'کیتا';
+  var NS_SPEEDS = [0.7, 0.85, 1, 1.15];
+  var NS_EXTRAS = [0, 1.5, 3];
+  function nsNow() { try { return (window.performance && performance.now) ? performance.now() : Date.now(); } catch (e) { return Date.now(); } }
+  var Ns = {
+    lessons: (window.NOSRAT_LESSONS || []).slice(),
+    info: window.NOSRAT_INFO || {},
+    el: null, screen: 'list', li: -1, si: 0, playing: false, done: false,
+    speed: 1, kana: sget('ns_kana') === '1', revealed: false, hint: false,
+    extra: (function () { var v = parseFloat(sget('ns_extra') || '0'); return NS_EXTRAS.indexOf(v) >= 0 ? v : 0; })(),
+    holdUntil: 0, holdStep: null, holding: false,
+    raf: 0, srcLesson: 0, srcFile: '', pendingT: null, pendingPlay: false, _circ: 2 * Math.PI * 33
+  };
+
+  function nsPosKey(n) { return 'nosrat2_pos_' + n; }
+  function nsDoneKey(n) { return 'nosrat2_done_' + n; }
+  function nsTime(sec) {
+    sec = Math.max(0, Math.round(sec));
+    var m = Math.floor(sec / 60), s = sec % 60;
+    return faDigits(m) + ':' + faDigits(s < 10 ? '0' + s : s);
+  }
+  function nsPosOf(n) {
+    var v = 0;
+    try { v = parseInt(localStorage.getItem(nsPosKey(n)) || '0', 10); } catch (e) { v = 0; }
+    return (isNaN(v) || v < 0) ? 0 : v;
+  }
+  function nsIsDone(n) { try { return localStorage.getItem(nsDoneKey(n)) === '1'; } catch (e) { return false; } }
+  function nsSavePos() {
+    if (Ns.li < 0 || Ns.done) return;
+    try { localStorage.setItem(nsPosKey(Ns.lessons[Ns.li].n), String(Ns.si)); } catch (e) { /* ignore */ }
+  }
+
+  function nsRenderList() {
+    var box = $('nsList'), meta = $('nsLeadMeta');
+    if (!box) return;
+    var totalSec = 0, totalSteps = 0, doneN = 0;
+    for (var i = 0; i < Ns.lessons.length; i++) {
+      totalSec += Ns.lessons[i].durationSec || 0;
+      totalSteps += Ns.lessons[i].steps.length;
+      if (nsIsDone(Ns.lessons[i].n)) doneN++;
+    }
+    if (meta) {
+      meta.textContent = faDigits(Ns.lessons.length) + ' درس آرام · ' + faDigits(totalSteps) + ' گام · حدود ' +
+        faDigits(Math.round(totalSec / 60)) + ' دقیقه صوت آفلاین' +
+        (doneN ? ' · ' + faDigits(doneN) + ' درس تمام شد' : '');
+    }
+    var html = '';
+    for (var k = 0; k < Ns.lessons.length; k++) {
+      var L = Ns.lessons[k], n = L.n, done = nsIsDone(n), pos = nsPosOf(n);
+      if (pos >= L.steps.length) pos = 0;
+      var partial = !done && pos > 0;
+      var btn = done ? 'دوباره' : (partial ? 'ادامه' : 'شروع');
+      var wl = '';
+      if (L.words && L.words.length) {
+        var parts = [];
+        for (var w = 0; w < L.words.length; w++) parts.push(esc(L.words[w].spell));
+        wl = '<div class="ns-card-words" dir="ltr">' + parts.join(' · ') + '</div>';
+      }
+      html += '<div class="ns-card' + (done ? ' done' : '') + '" data-lesson="' + k + '">' +
+        '<span class="ns-num" aria-hidden="true">' + faDigits(n) + '</span>' +
+        '<div class="ns-card-main">' +
+          '<div class="ns-card-title">درس ' + faDigits(n) + ' · ' + esc(L.title) + '</div>' +
+          '<div class="ns-card-sub">' + esc(L.sub || '') + '</div>' + wl +
+          '<div class="ns-card-meta"><span>' + faDigits(L.steps.length) + ' گام</span><span>' + nsTime(L.durationSec) + ' دقیقه</span>' +
+            (done ? '<span class="ns-done-badge">✓ تمام شد</span>' : '') +
+            (partial ? '<span class="ns-pos-badge">گام ' + faDigits(pos + 1) + ' از ' + faDigits(L.steps.length) + '</span>' : '') +
+          '</div>' +
+        '</div>' +
+        '<button type="button" class="ns-go' + (done ? ' ghost' : '') + '" data-lesson="' + k + '">' + btn + '</button>' +
+      '</div>';
+    }
+    box.innerHTML = html;
+  }
+
+  function nsShowScreen(which) {
+    Ns.screen = which;
+    $('nsListScreen').hidden = which !== 'list';
+    $('nsPlayer').hidden = which !== 'player';
+    if (which === 'player') {
+      $('nsPlayView').hidden = Ns.done;
+      $('nsDone').hidden = !Ns.done;
+    }
+  }
+
+  function nsUpdatePlayBtn() {
+    var b = $('nsPlayBtn');
+    if (!b) return;
+    var icon = Ns.playing
+      ? '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4.2" height="14" rx="1.2"/><rect x="13.8" y="5" width="4.2" height="14" rx="1.2"/></svg>'
+      : '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6a1 1 0 0 0 1.5.86l11-6.8a1 1 0 0 0 0-1.72l-11-6.8A1 1 0 0 0 8 5.2z"/></svg>';
+    b.innerHTML = icon + '<span>' + (Ns.playing ? 'توقف' : 'پخش') + '</span>';
+    b.setAttribute('aria-label', Ns.playing ? 'توقف پخش' : 'پخش');
+  }
+
+  function nsSyncOptionButtons() {
+    var i, els = document.querySelectorAll('#nsSpeedRow [data-speed]');
+    for (i = 0; i < els.length; i++) {
+      var v = parseFloat(els[i].getAttribute('data-speed'));
+      els[i].setAttribute('aria-pressed', Math.abs(v - Ns.speed) < 0.001 ? 'true' : 'false');
+    }
+    els = document.querySelectorAll('#nsPauseRow [data-extra]');
+    for (i = 0; i < els.length; i++) {
+      var x = parseFloat(els[i].getAttribute('data-extra')) || 0;
+      els[i].setAttribute('aria-pressed', Math.abs(x - Ns.extra) < 0.001 ? 'true' : 'false');
+    }
+  }
+
+  function nsRenderPlayer() {
+    var L = Ns.lessons[Ns.li];
+    if (!L) return;
+    var s = L.steps[Ns.si];
+    if (!s) return;
+    $('nsPTitle').textContent = 'درس ' + faDigits(L.n) + ' · ' + L.title;
+    $('nsBar').style.width = (((Ns.si + 1) / L.steps.length) * 100).toFixed(1) + '%';
+    $('nsProgTxt').textContent = Ns.done ? 'تمام شد' : ('گام ' + faDigits(Ns.si + 1) + ' از ' + faDigits(L.steps.length));
+    var ph = $('nsPhase');
+    ph.textContent = NS_PHASES[s.phase] || '';
+    ph.className = 'ns-phase ph-' + s.phase;
+    var spk = $('nsSpeaker');
+    if (s.phase === 'dialogue') { spk.hidden = false; spk.textContent = s.speaker === 'f' ? NS_SPEAKER_F : NS_SPEAKER_M; }
+    else spk.hidden = true;
+
+    var faEl = $('nsFa'), spellEl = $('nsSpell'), kanaEl = $('nsKana'), rev = $('nsRevealBtn');
+    var fa = s.fa || '';
+    var hideSpell = !!s.hideSpell || (s.phase === 'recall' && !Ns.revealed);
+    if (s.phase === 'dialogue' && s.hideSpell) fa = 'فقط گوش بده؛ این گفت‌وگو را آخر درس کامل می‌فهمی.';
+    faEl.textContent = fa;
+    faEl.hidden = !fa;
+    spellEl.textContent = s.spell || '';
+    spellEl.className = 'ns-spell' + (hideSpell ? ' hidden-spell' : '') + (s.phase === 'answer' ? ' ok' : '');
+    kanaEl.textContent = s.kana || '';
+    kanaEl.hidden = !(Ns.kana && s.kana && !hideSpell);
+
+    /* Back-chaining line during teach: «yoo ← ha-yoo ← o-ha-yoo» */
+    var chainEl = $('nsChain');
+    if (s.phase === 'teach' && s.chain && s.chain.length > 1) {
+      chainEl.hidden = false;
+      chainEl.innerHTML = '<span class="ns-chain-lbl">از آخر به اول:</span>' + esc(s.chain.join(' ← '));
+    } else {
+      chainEl.hidden = true;
+      chainEl.textContent = '';
+    }
+
+    /* recall: «نمایش هجی» + «نکته حافظه», both hidden by default */
+    var showReveal = (s.phase === 'recall' && !Ns.revealed && !!s.spell);
+    var showHintBtn = (s.phase === 'recall' && !Ns.hint && !!s.mnem);
+    rev.hidden = !showReveal;
+    $('nsHintBtn').hidden = !showHintBtn;
+    $('nsRevealRow').hidden = !(showReveal || showHintBtn);
+    /* mnemonic card: always in teach (and answer), in recall only after «نکته حافظه» */
+    var showMnem = !!s.mnem && (s.phase === 'teach' || s.phase === 'answer' || (s.phase === 'recall' && Ns.hint));
+    $('nsMnem').hidden = !showMnem;
+    if (showMnem) $('nsMnemTxt').textContent = s.mnem;
+
+    var hint = $('nsHint');
+    hint.textContent = (s.phase === 'dialogue' && s.hideSpell)
+      ? 'گفت‌وگوی اول درس؛ ترجمه‌اش در پایان درس می‌آید.'
+      : (NS_HINTS[s.phase] || '');
+    var kt = $('nsKanaTg');
+    kt.setAttribute('aria-pressed', Ns.kana ? 'true' : 'false');
+    kt.classList.toggle('on', Ns.kana);
+    $('nsPrev').disabled = (Ns.si <= 0);
+    nsSyncOptionButtons();
+    $('nsCount').classList.remove('show');
+    nsUpdatePlayBtn();
+  }
+
+  function nsUpdateCountdown(t, s) {
+    var c = $('nsCount');
+    if (!c) return;
+    var now = nsNow();
+    var holding = Ns.holdUntil && now < Ns.holdUntil;
+    var inPause = s.pauseStart != null && s.pauseEnd != null && t >= s.pauseStart - 0.05 && t <= s.pauseEnd + 0.12;
+    if (!inPause && !holding) { c.classList.remove('show'); return; }
+    c.classList.add('show');
+    var pauseLen = (s.pauseStart != null && s.pauseEnd != null) ? Math.max(0, s.pauseEnd - s.pauseStart) : 0;
+    var extraRem = holding ? Math.max(0, (Ns.holdUntil - now) / 1000) : Ns.extra;
+    var total = Math.max(0.01, pauseLen + (Ns.extra > 0 && pauseLen > 0 ? Ns.extra : 0));
+    var base = inPause ? Math.max(0, s.pauseEnd - t) : 0;
+    var rem = base + (pauseLen > 0 ? extraRem : 0);
+    var frac = Math.min(1, Math.max(0, 1 - rem / total));
+    $('nsCountNum').textContent = faDigits(Math.ceil(rem));
+    var ring = $('nsRingFg');
+    ring.style.strokeDasharray = Ns._circ.toFixed(2);
+    ring.style.strokeDashoffset = (Ns._circ * frac).toFixed(2);
+    $('nsCountLbl').textContent = s.phase === 'recall' ? 'با صدای بلند جواب بده…' : 'با صدای بلند تکرار کن…';
+  }
+
+  function nsClearHold() {
+    Ns.holdUntil = 0; Ns.holdStep = null; Ns.holding = false;
+  }
+
+  function nsLoop() {
+    Ns.raf = 0;
+    if (!Ns.playing || Ns.screen !== 'player' || Ns.done || !Ns.el) return;
+    var L = Ns.lessons[Ns.li];
+    if (!L) return;
+    var steps = L.steps;
+    var now = nsNow();
+    /* Pause Extension: the audio is paused while the extra seconds count down */
+    if (Ns.holdUntil) {
+      var hs = steps[Ns.si];
+      if (now < Ns.holdUntil) {
+        nsUpdateCountdown(hs.pauseEnd != null ? hs.pauseEnd : Ns.el.currentTime, hs);
+        Ns.raf = requestAnimationFrame(nsLoop);
+        return;
+      }
+      Ns.holdUntil = 0; Ns.holding = false;   /* keep holdStep so this pass of the step does not hold twice */
+      try { Ns.el.playbackRate = Ns.speed; } catch (e) { /* ignore */ }
+      var pr = Ns.el.play();
+      if (pr && pr.then) pr.catch(function () { /* ignore */ });
+    }
+    var t = Ns.el.currentTime;
+    var last = steps[steps.length - 1];
+    if (t >= last.tEnd - 0.06) { nsComplete(); return; }
+    var idx = 0;
+    for (var i = 0; i < steps.length; i++) {
+      if (t + 0.004 >= steps[i].tStart) idx = i; else break;
+    }
+    if (idx !== Ns.si) {
+      Ns.si = idx; Ns.revealed = false; Ns.hint = false; Ns.holdStep = null;
+      nsSavePos();
+      nsRenderPlayer();
+    }
+    var cur = steps[Ns.si];
+    /* a step's pause was already held: re-arm once the playhead is well past it (e.g. after «تکرار») */
+    if (Ns.holdStep && (Ns.holdStep !== cur.id || cur.pauseEnd == null || t > cur.pauseEnd + 0.6)) Ns.holdStep = null;
+    /* trigger the extra hold right at the end of a real pause */
+    if (Ns.extra > 0 && cur.pauseEnd != null && cur.pauseStart != null && !Ns.holding
+        && Ns.holdStep !== cur.id && !Ns.el.paused
+        && t >= cur.pauseEnd - 0.06 && t <= Math.min(cur.pauseEnd + 0.4, cur.tEnd - 0.08)) {
+      Ns.holding = true; Ns.holdStep = cur.id; Ns.holdUntil = now + Ns.extra * 1000;
+      try { Ns.el.pause(); } catch (e) { /* ignore */ }
+      nsUpdateCountdown(t, cur);
+      Ns.raf = requestAnimationFrame(nsLoop);
+      return;
+    }
+    nsUpdateCountdown(t, cur);
+    Ns.raf = requestAnimationFrame(nsLoop);
+  }
+  function nsStartLoop() {
+    if (Ns.raf) cancelAnimationFrame(Ns.raf);
+    Ns.raf = requestAnimationFrame(nsLoop);
+  }
+  function nsStopLoop() {
+    if (Ns.raf) { cancelAnimationFrame(Ns.raf); Ns.raf = 0; }
+  }
+
+  function nsPlay() {
+    var el = Ns.el;
+    if (!el || Ns.done) return;
+    if (Ns.holdUntil) nsClearHold();
+    try { el.playbackRate = Ns.speed; } catch (e) { /* ignore */ }
+    var p = el.play();
+    if (p && p.then) p.catch(function () {
+      Ns.playing = false; nsUpdatePlayBtn();
+      showToast('صدا شروع نشد؛ یک بار دیگر دکمهٔ پخش را بزن.');
+    });
+  }
+  function nsPause() {
+    if (Ns.holdUntil) {
+      nsClearHold();
+      Ns.playing = false; nsStopLoop(); nsUpdatePlayBtn();
+      $('nsCount').classList.remove('show');
+      return;
+    }
+    if (Ns.el && !Ns.el.paused) { try { Ns.el.pause(); } catch (e) { /* ignore */ } }
+    else { Ns.playing = false; nsUpdatePlayBtn(); }
+  }
+  function nsPauseIfLeaving() {
+    if (Ns.el && !Ns.el.paused) { try { Ns.el.pause(); } catch (e) { /* ignore */ } }
+  }
+
+  function nsOpenLesson(idx, autoplay) {
+    var L = Ns.lessons[idx];
+    if (!L || !Ns.el) return;
+    var el = Ns.el;
+    nsClearHold();
+    Ns.li = idx; Ns.done = false; Ns.revealed = false; Ns.hint = false;
+    var pos = nsPosOf(L.n);
+    if (pos >= L.steps.length) pos = 0;
+    Ns.si = pos;
+    var t = L.steps[pos].tStart || 0;
+    try { el.pause(); } catch (e) { /* ignore */ }
+    try { el.playbackRate = Ns.speed; } catch (e) { /* ignore */ }
+    var srcUrl = OTA.lessonUrl(L);
+    if (Ns.srcLesson !== L.n || Ns.srcFile !== srcUrl || !el.getAttribute('src')) {
+      Ns.srcLesson = L.n;
+      Ns.srcFile = srcUrl;
+      el.setAttribute('src', srcUrl);
+      Ns.pendingT = t;
+      Ns.pendingPlay = !!autoplay;
+      try { el.load(); } catch (e) { /* ignore */ }
+      if (el.readyState >= 1) nsApplyPending();
+      var myLi = idx, myN = L.n;
+      setTimeout(function () {
+        if (Ns.screen === 'player' && Ns.li === myLi && Ns.lessons[Ns.li] && Ns.lessons[Ns.li].n === myN && Ns.pendingPlay) nsApplyPending();
+      }, 1400);
+    } else {
+      try { el.currentTime = t; } catch (e) { Ns.pendingT = t; }
+      if (autoplay) nsPlay();
+    }
+    nsShowScreen('player');
+    nsRenderPlayer();
+    window.scrollTo(0, 0);
+  }
+
+  function nsApplyPending() {
+    var el = Ns.el;
+    if (!el) return;
+    if (Ns.pendingT != null) {
+      try { if (Math.abs(el.currentTime - Ns.pendingT) > 0.05) el.currentTime = Ns.pendingT; } catch (e) { /* ignore */ }
+      Ns.pendingT = null;
+    }
+    if (Ns.pendingPlay) {
+      Ns.pendingPlay = false;
+      nsPlay();
+    }
+  }
+
+  function nsGoStep(i, andPlay) {
+    var L = Ns.lessons[Ns.li];
+    if (!L) return;
+    i = Math.max(0, Math.min(L.steps.length - 1, i));
+    nsClearHold();
+    Ns.si = i;
+    Ns.revealed = false;
+    Ns.hint = false;
+    var t = L.steps[i].tStart || 0;
+    /* the user chose a step: drop any pending start position from opening the lesson */
+    Ns.pendingPlay = false;
+    if (Ns.el) {
+      try { Ns.el.currentTime = t; Ns.pendingT = null; } catch (e) { Ns.pendingT = t; }
+    }
+    nsSavePos();
+    nsRenderPlayer();
+    if (andPlay) nsPlay();
+  }
+
+  function nsComplete() {
+    var L = Ns.lessons[Ns.li];
+    if (!L) return;
+    nsClearHold();
+    try { Ns.el.pause(); } catch (e) { /* ignore */ }
+    Ns.playing = false; nsStopLoop(); Ns.done = true; Ns.revealed = false; Ns.hint = false;
+    try {
+      localStorage.setItem(nsDoneKey(L.n), '1');
+      localStorage.setItem(nsPosKey(L.n), '0');
+    } catch (e) { /* ignore */ }
+    $('nsBar').style.width = '100%';
+    $('nsProgTxt').textContent = 'تمام شد';
+    var next = Ns.lessons[Ns.li + 1];
+    var html = '<div class="ns-done-stamp" aria-hidden="true">✓</div>' +
+      '<h3>آفرین! درس ' + faDigits(L.n) + ' تمام شد</h3>' +
+      '<p>' + (next ? 'یک تیک سبز خورد. اگر می‌خواهی محکم‌تر شود همین درس را دوباره گوش کن؛ وگرنه برو درس بعد. برای نتیجهٔ بهتر، هر درس را دو روز پشت سر هم گوش کن.' : 'دورهٔ هشت‌درسی نصرت را کامل کردی! هر روز فقط یک درس را آرام گوش کن و با صدای بلند تکرار کن.') + '</p>' +
+      '<div class="ns-done-actions">' +
+        (next ? '<button type="button" class="btn primary" data-nsdone="next">درس بعدی</button>' : '') +
+        '<button type="button" class="btn' + (next ? '' : ' primary') + '" data-nsdone="again">گوش دادن دوباره</button>' +
+        '<button type="button" class="btn" data-nsdone="list">درس‌ها</button>' +
+      '</div>';
+    $('nsDone').innerHTML = html;
+    $('nsPlayView').hidden = true;
+    $('nsDone').hidden = false;
+    nsRenderList();
+  }
+
+  function nsBackToList() {
+    if (Ns.el && !Ns.el.paused) { try { Ns.el.pause(); } catch (e) { /* ignore */ } }
+    nsClearHold();
+    Ns.playing = false; nsStopLoop();
+    Ns.pendingPlay = false; Ns.pendingT = null;
+    nsSavePos();
+    nsShowScreen('list');
+    nsRenderList();
+    window.scrollTo(0, 0);
+  }
+
+  function nsSetSpeed(v) {
+    if (NS_SPEEDS.indexOf(v) < 0) v = 1;
+    Ns.speed = v;
+    sset('ns_speed', String(v));
+    if (Ns.el) { try { Ns.el.playbackRate = Ns.speed; } catch (e) { /* ignore */ } }
+    nsSyncOptionButtons();
+  }
+
+  function nsSetExtra(v) {
+    if (NS_EXTRAS.indexOf(v) < 0) v = 0;
+    Ns.extra = v;
+    sset('ns_extra', String(v));
+    nsSyncOptionButtons();
+  }
+
+  function nsRenderTab() {
+    if (Ns.screen === 'player' && Ns.li >= 0) {
+      $('nsPlayView').hidden = Ns.done;
+      $('nsDone').hidden = !Ns.done;
+      nsRenderPlayer();
+    } else {
+      nsShowScreen('list');
+      nsRenderList();
+    }
+  }
+
+  function nsInit() {
+    Ns.el = $('nosratAudio');
+    var sp = parseFloat(sget('ns_speed') || '1');
+    if (NS_SPEEDS.indexOf(sp) < 0) sp = 1;
+    Ns.speed = sp;
+    var el = Ns.el;
+    if (el) {
+      el.addEventListener('play', function () { Ns.playing = true; nsUpdatePlayBtn(); nsStartLoop(); });
+      el.addEventListener('playing', function () { Ns.playing = true; nsUpdatePlayBtn(); nsStartLoop(); });
+      el.addEventListener('pause', function () {
+        if (Ns.holding) return;   /* the extra-pause hold pauses the audio on purpose */
+        Ns.playing = false; nsUpdatePlayBtn(); nsStopLoop();
+      });
+      el.addEventListener('ended', function () { if (Ns.screen === 'player' && !Ns.done) nsComplete(); });
+      el.addEventListener('loadedmetadata', function () {
+        if (Ns.pendingT != null || Ns.pendingPlay) nsApplyPending();
+      });
+      el.addEventListener('error', function () { showToast('فایل صوتی این درس بارگذاری نشد. دوباره امتحان کن.'); });
+    }
+    $('nsList').addEventListener('click', function (e) {
+      var t = e.target.closest ? e.target.closest('[data-lesson]') : null;
+      if (!t) return;
+      nsOpenLesson(parseInt(t.getAttribute('data-lesson'), 10), true);
+    });
+    $('nsBack').addEventListener('click', nsBackToList);
+    $('nsPlayBtn').addEventListener('click', function () { if (Ns.playing) nsPause(); else nsPlay(); });
+    $('nsPrev').addEventListener('click', function () { nsGoStep(Ns.si - 1, true); });
+    $('nsNext').addEventListener('click', function () {
+      var L = Ns.lessons[Ns.li];
+      if (!L) return;
+      if (Ns.si >= L.steps.length - 1) nsComplete();
+      else nsGoStep(Ns.si + 1, true);
+    });
+    $('nsRepeat').addEventListener('click', function () { nsGoStep(Ns.si, true); });
+    $('nsSpeedRow').addEventListener('click', function (e) {
+      var b = e.target.closest ? e.target.closest('[data-speed]') : null;
+      if (b) nsSetSpeed(parseFloat(b.getAttribute('data-speed')));
+    });
+    $('nsPauseRow').addEventListener('click', function (e) {
+      var b = e.target.closest ? e.target.closest('[data-extra]') : null;
+      if (b) nsSetExtra(parseFloat(b.getAttribute('data-extra')) || 0);
+    });
+    $('nsRevealBtn').addEventListener('click', function () { Ns.revealed = true; nsRenderPlayer(); });
+    $('nsHintBtn').addEventListener('click', function () { Ns.hint = true; nsRenderPlayer(); });
+    $('nsKanaTg').addEventListener('click', function () {
+      Ns.kana = !Ns.kana;
+      sset('ns_kana', Ns.kana ? '1' : '0');
+      nsRenderPlayer();
+    });
+    $('nsDone').addEventListener('click', function (e) {
+      var b = e.target.closest ? e.target.closest('[data-nsdone]') : null;
+      if (!b) return;
+      var act = b.getAttribute('data-nsdone');
+      if (act === 'next') { if (Ns.lessons[Ns.li + 1]) nsOpenLesson(Ns.li + 1, true); }
+      else if (act === 'again') { Ns.done = false; $('nsDone').hidden = true; $('nsPlayView').hidden = false; nsGoStep(0, true); }
+      else if (act === 'list') nsBackToList();
+    });
+    nsSyncOptionButtons();
+    nsRenderList();
+  }
+
+  /* ======================= tabs ======================= */
+  function showTab(tab, silent) {
+    if (['study', 'nosrat', 'quiz', 'words', 'stats'].indexOf(tab) < 0) tab = 'study';
+    if (tab !== 'nosrat') nsPauseIfLeaving();
+    ui.tab = tab;
+    sset('ui_tab', tab);
+    var panels = document.querySelectorAll('.panel');
+    for (var i = 0; i < panels.length; i++) panels[i].hidden = (panels[i].id !== 'tab-' + tab);
+    var btns = document.querySelectorAll('.tabbtn');
+    for (var j = 0; j < btns.length; j++) {
+      var on = btns[j].getAttribute('data-tab') === tab;
+      btns[j].classList.toggle('active', on);
+      btns[j].setAttribute('aria-selected', on ? 'true' : 'false');
+    }
+    if (tab === 'study') renderStudy();
+    else if (tab === 'nosrat') nsRenderTab();
+    else if (tab === 'quiz') { ensureQuizMode(); if (!quiz.q) loadQuestion(!silent); else renderQuiz(); }
+    else if (tab === 'words') renderWords();
+    else if (tab === 'stats') renderStats();
+    if (!silent) window.scrollTo(0, 0);
+  }
+
+  /* ======================= event wiring ======================= */
+  var deckEl = $('studyDeck');
+  deckEl.addEventListener('click', function (e) {
+    var sp = e.target.closest ? e.target.closest('[data-speak]') : null;
+    if (sp) { e.stopPropagation(); Sound.speak(sp.getAttribute('data-speak'), parseFloat(sp.getAttribute('data-speed')) || 1); return; }
+    var st = e.target.closest ? e.target.closest('[data-star]') : null;
+    if (st) { e.stopPropagation(); toggleFav(st.getAttribute('data-star')); renderStudy(); return; }
+    flipCard();
+  });
+  deckEl.addEventListener('keydown', function (e) {
+    if ((e.key === 'Enter' || e.key === ' ') && e.target === deckEl) { e.preventDefault(); flipCard(); }
+  });
+  $('revealRow').addEventListener('click', function (e) { if (e.target.closest('button')) flipCard(); });
+  $('rateRow').addEventListener('click', function (e) {
+    var b = e.target.closest ? e.target.closest('[data-rating]') : null;
+    if (b) rateCurrent(b.getAttribute('data-rating'));
+  });
+  $('tgSpell').addEventListener('click', function () {
+    ui.spell = !ui.spell; sset('ui_spell', ui.spell ? '1' : '0'); renderStudy();
+  });
+  $('tgScript').addEventListener('click', function () {
+    ui.script = !ui.script; sset('ui_script', ui.script ? '1' : '0'); renderStudy();
+  });
+  $('tgKana').addEventListener('click', function () {
+    ui.kana = !ui.kana; sset('ui_kana', ui.kana ? '1' : '0'); renderStudy();
+  });
+
+  var tabbtns = document.querySelectorAll('.tabbtn');
+  for (var tb = 0; tb < tabbtns.length; tb++) {
+    (function (btn) {
+      btn.addEventListener('click', function () { showTab(btn.getAttribute('data-tab')); });
+    })(tabbtns[tb]);
+  }
+
+  $('main').addEventListener('click', function (e) {
+    var bb = e.target.closest ? e.target.closest('[data-box-back]') : null;
+    if (bb) { setBoxFilter(bb.getAttribute('data-box-back')); return; }
+    var g = e.target.closest ? e.target.closest('[data-goto]') : null;
+    if (g) showTab(g.getAttribute('data-goto'));
+  });
+
+  $('boxStrip').addEventListener('click', function (e) {
+    var bt = e.target.closest ? e.target.closest('[data-box]') : null;
+    if (bt) setBoxFilter(bt.getAttribute('data-box'));
+  });
+
+  $('quizCard').addEventListener('click', function (e) {
+    var sp = e.target.closest ? e.target.closest('[data-qspeak]') : null;
+    if (sp) { e.stopPropagation(); if (quiz.q) Sound.speak(quiz.q.w, parseFloat(sp.getAttribute('data-qspeak')) || 1); return; }
+    var opt = e.target.closest ? e.target.closest('[data-opt]') : null;
+    if (opt) { answerQuiz(+opt.getAttribute('data-opt')); return; }
+    var nx = e.target.closest ? e.target.closest('[data-next]') : null;
+    if (nx) { loadQuestion(true); return; }
+  });
+  var segs = document.querySelectorAll('.segbtn');
+  for (var sg = 0; sg < segs.length; sg++) {
+    (function (btn) {
+      btn.addEventListener('click', function () {
+        quiz.mode = btn.getAttribute('data-qmode');
+        sset('quiz_mode', quiz.mode);
+        quiz.q = null; quiz.answered = false; quiz.bag = []; quiz.lastId = null;
+        loadQuestion(true);
+        window.scrollTo(0, 0);
+      });
+    })(segs[sg]);
+  }
+
+  $('wordSearch').addEventListener('input', function (e) {
+    wordQuery = e.target.value || '';
+    updateSearchClear();
+    renderWords();
+  });
+  $('wordClear').addEventListener('click', function () {
+    wordQuery = ''; $('wordSearch').value = ''; updateSearchClear(); renderWords(); $('wordSearch').focus();
+  });
+  $('wordChips').addEventListener('click', function (e) {
+    var b = e.target.closest ? e.target.closest('[data-filter]') : null;
+    if (!b) return;
+    wordFilter = b.getAttribute('data-filter');
+    expandedId = null;
+    renderWords();
+  });
+  $('wordList').addEventListener('click', function (e) {
+    var star = e.target.closest ? e.target.closest('[data-star]') : null;
+    if (star) { e.stopPropagation(); toggleFav(star.getAttribute('data-star')); renderWords(); return; }
+    var sp = e.target.closest ? e.target.closest('[data-speak]') : null;
+    if (sp) { e.stopPropagation(); Sound.speak(sp.getAttribute('data-speak'), parseFloat(sp.getAttribute('data-speed')) || 1); return; }
+    var pr = e.target.closest ? e.target.closest('[data-practice]') : null;
+    if (pr) { e.stopPropagation(); practiceWord(pr.getAttribute('data-practice')); return; }
+    var wm = e.target.closest ? e.target.closest('[data-word]') : null;
+    if (wm) {
+      var id = wm.getAttribute('data-word');
+      expandedId = (expandedId === id) ? null : id;
+      var w = BY_ID[id];
+      if (w) Sound.speak(w, 1);
+      renderWords();
+      return;
+    }
+  });
+
+  /* ======================= theme (روشن / تاریک / خودکار) ======================= */
+  var THEME_KEY = 'ui_theme';
+  var themeMode = 'auto';
+  try { themeMode = localStorage.getItem(THEME_KEY) || 'auto'; } catch (e) { themeMode = 'auto'; }
+  if (['auto', 'light', 'dark'].indexOf(themeMode) < 0) themeMode = 'auto';
+  var mqDark = null;
+  try { mqDark = window.matchMedia('(prefers-color-scheme: dark)'); } catch (e) { mqDark = null; }
+  function effectiveDark() { return themeMode === 'dark' || (themeMode === 'auto' && !!(mqDark && mqDark.matches)); }
+  function applyTheme() {
+    var root = document.documentElement;
+    if (themeMode === 'light' || themeMode === 'dark') root.setAttribute('data-theme', themeMode);
+    else root.removeAttribute('data-theme');
+    var dark = effectiveDark();
+    var btn = $('themeBtn');
+    if (btn) {
+      btn.setAttribute('data-mode', dark ? 'dark' : 'light');
+      btn.setAttribute('title', themeMode === 'auto' ? 'حالت خودکار — مطابق گوشی' : (themeMode === 'dark' ? 'حالت تاریک' : 'حالت روشن'));
+      btn.setAttribute('aria-label', 'تغییر حالت نمایش؛ الان: ' + (themeMode === 'auto' ? 'خودکار' : (themeMode === 'dark' ? 'تاریک' : 'روشن')));
+    }
+    try {
+      var metas = document.querySelectorAll('meta[name="theme-color"]');
+      for (var i = 0; i < metas.length; i++) metas[i].setAttribute('content', dark ? '#0D1218' : '#F5F1E8');
+    } catch (e) { /* ignore */ }
+  }
+  function cycleTheme() {
+    themeMode = themeMode === 'auto' ? 'dark' : (themeMode === 'dark' ? 'light' : 'auto');
+    try { localStorage.setItem(THEME_KEY, themeMode); } catch (e) { /* ignore */ }
+    applyTheme();
+    showToast(themeMode === 'auto' ? 'حالت خودکار (مطابق گوشی)' : (themeMode === 'dark' ? 'حالت تاریک' : 'حالت روشن'), 1500);
+  }
+  function faDateTime(ts) {
+    if (!ts) return '—';
+    try {
+      var d = new Date(ts);
+      if (isNaN(d.getTime())) return '—';
+      return new Intl.DateTimeFormat('fa-IR-u-ca-persian', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' }).format(d);
+    } catch (e) { return String(ts); }
+  }
+
+  /* ======================= content refresh (بعد از به‌روزرسانی OTA) ======================= */
+  function refreshContentFromGlobals() {
+    WORDS = (window.WORDS || []).slice().sort(function (a, b) { return a.order - b.order; });
+    BY_ID = Object.create(null);
+    WORDS.forEach(function (w) { BY_ID[w.id] = w; });
+    META = window.DUOLINGO_META || { updatedAt: '', streak: 0, section: '', unitTitle: '', totalWords: WORDS.length };
+    AUDIO_MAP = window.AUDIO_MAP || {};
+    Sound.map = AUDIO_MAP;
+    Sound.info = window.AUDIO_INFO || {};
+    Ns.lessons = (window.NOSRAT_LESSONS || []).slice();
+    Ns.info = window.NOSRAT_INFO || {};
+    Ns.srcFile = '';
+    stateCache = Object.create(null);
+    quiz.q = null; quiz.answered = false; quiz.bag = []; quiz.lastId = null;
+    startSession();
+    updateStudyMeta();
+    showTab(ui.tab, true);
+  }
+
+  /* ======================= OTA content sync (به‌روزرسانی خودکار درس‌ها) =======================
+     معماری: اپ کامل آفلاین است و همهٔ فایل‌ها داخل خود اپ هستند. هر بار که اپ باز می‌شود
+     (و با دکمهٔ «به‌روزرسانی درس‌ها» در تب آمار) اگر اینترنت باشد فایل content/manifest.json
+     از گیت‌هاب پرسیده می‌شود. اگر نسخهٔ آنلاین از نسخهٔ نصب‌شده بزرگ‌تر بود، فایل‌های تازه
+     (words.js و audio-map.js و nosrat-lessons.js و mp3های جدید) دانلود و در Cache Storage
+     نگه داشته می‌شوند؛ پیشرفت لایتنر در localStorage دست‌نخورده می‌ماند.
+     برای تغییر آدرس مخزن فقط همین یک خط را عوض کن: */
+  var CONTENT_MANIFEST_URL = 'https://homayoundehghan1356-art.github.io/nihongo-srs/content/manifest.json';
+  /* آدرس پشتیبان: اگر مخزن با نام قدیمی (nihingo-srs) در دسترس باشد از این استفاده می‌شود؛
+     وقتی نام مخزن درست شود، خودِ آدرس بالا کار می‌کند و این خط می‌تواند بماند یا حذف شود. */
+  var CONTENT_MANIFEST_FALLBACK_URL = 'https://homayoundehghan1356-art.github.io/nihingo-srs/content/manifest.json';
+  var OTA_CACHE = 'nihongo-content-v1';
+  var OTA_META_KEY = 'ota_meta';
+  var OTA_LAST_CHECK_KEY = 'ota_last_check';
+  var OTA_BANER_TIMER = null;
+
+  function otaContentType(rel) {
+    if (/\.mp3($|\?)/i.test(rel)) return 'audio/mpeg';
+    if (/\.js($|\?)/i.test(rel)) return 'application/javascript; charset=utf-8';
+    if (/\.json($|\?)/i.test(rel)) return 'application/json; charset=utf-8';
+    return 'application/octet-stream';
+  }
+
+  var OTA = {
+    checking: false,
+    bundledVersion: 1,
+    localVersion: 1,
+    meta: null,
+    manifestBase: '',
+    blobUrls: {},
+    _checkPromise: null,
+    supported: !!(typeof window.caches !== 'undefined' && window.fetch && window.Promise && window.URL && URL.createObjectURL),
+
+    abs: function (rel) {
+      try { return new URL(rel, this.manifestBase || CONTENT_MANIFEST_URL).href; } catch (e) { return rel; }
+    },
+    applyScript: function (text) {
+      try { (new Function(text))(); return true; } catch (e) { return false; }
+    },
+    fileUrl: function (rel) { return this.blobUrls[rel] || ''; },
+    lessonUrl: function (L) {
+      if (L && L.file && this.blobUrls[L.file]) return this.blobUrls[L.file];
+      return (L && L.file) || '';
+    },
+
+    init: function () {
+      var self = this;
+      self.meta = readJSON(OTA_META_KEY);
+      if (self.meta && self.meta.manifestBase) self.manifestBase = self.meta.manifestBase;
+      var ready = self.supported
+        ? fetch('manifest.json', { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (m) { return (m && typeof m.version === 'number') ? m.version : 1; }).catch(function () { return 1; })
+        : Promise.resolve(1);
+      self._ready = ready.then(function (bv) {
+        self.bundledVersion = bv || 1;
+        if (self.meta && self.meta.version > self.bundledVersion && self.meta.manifest) {
+          return self.restoreFromCache(self.meta).then(function (ok) {
+            self.localVersion = ok ? self.meta.version : self.bundledVersion;
+          }).catch(function () { self.localVersion = self.bundledVersion; });
+        }
+        self.localVersion = self.bundledVersion;
+        /* نسخهٔ ذخیره‌شده کهنه‌تر از نسخهٔ داخل اپ است: پاکش کن */
+        if (self.meta && self.meta.version <= self.bundledVersion) self.clearCache();
+      }).then(function () {
+        self.renderStats();
+        setTimeout(function () { self.check(false); }, 1500);
+      });
+      return self._ready;
+    },
+
+    clearCache: function () {
+      var self = this;
+      self.meta = null;
+      try { localStorage.removeItem(OTA_META_KEY); } catch (e) { /* ignore */ }
+      if (self.supported) { try { caches.delete(OTA_CACHE); } catch (e) { /* ignore */ } }
+    },
+
+    restoreFromCache: function (meta) {
+      var self = this;
+      if (!self.supported || !meta || !meta.manifest) return Promise.resolve(false);
+      var man = meta.manifest;
+      return caches.open(OTA_CACHE).then(function (cache) {
+        function loadText(rel) {
+          if (!rel) return Promise.resolve(null);
+          return cache.match(self.abs(rel)).then(function (r) { return r ? r.text() : null; }).catch(function () { return null; });
+        }
+        return Promise.all([loadText(man.wordsUrl), loadText(man.audioMapUrl), loadText(man.nosratLessonsUrl)]).then(function (texts) {
+          var ok = false;
+          if (texts[0]) ok = self.applyScript(texts[0]) || ok;
+          if (texts[1]) ok = self.applyScript(texts[1]) || ok;
+          if (texts[2]) ok = self.applyScript(texts[2]) || ok;
+          /* آدرس‌های blob برای فایل‌های صوتی ذخیره‌شده */
+          try { for (var k in self.blobUrls) { try { URL.revokeObjectURL(self.blobUrls[k]); } catch (e) { /* ignore */ } } } catch (e) { /* ignore */ }
+          self.blobUrls = {};
+          var jobs = [];
+          if (man.audioUrl) {
+            jobs.push(cache.match(self.abs(man.audioUrl)).then(function (r) { return r ? r.blob() : null; }).then(function (b) {
+              if (b) { var u = URL.createObjectURL(b); self.blobUrls[man.audioUrl] = u; self.blobUrls['audio.mp3'] = u; Sound.setSrc(u); }
+            }));
+          }
+          var list = man.lessons || [];
+          for (var i = 0; i < list.length; i++) {
+            (function (L) {
+              if (!L || !L.file) return;
+              jobs.push(cache.match(self.abs(L.file)).then(function (r) { return r ? r.blob() : null; }).then(function (b) {
+                if (b) self.blobUrls[L.file] = URL.createObjectURL(b);
+              }));
+            })(list[i]);
+          }
+          return Promise.all(jobs).then(function () {
+            if (ok) refreshContentFromGlobals();
+            return ok;
+          });
+        });
+      });
+    },
+
+    check: function (manual) {
+      var self = this;
+      if (self.checking) return self._checkPromise || Promise.resolve(false);
+      if (!self.supported) {
+        if (manual) { showToast('این دستگاه از به‌روزرسانی خودکار پشتیبانی نمی‌کند.', 2600); self.setStatus('warn', 'در این محیط امکان دریافت خودکار درس‌ها نیست؛ نسخهٔ آفلاین استفاده می‌شود.'); }
+        return Promise.resolve(false);
+      }
+      if (navigator.onLine === false) {
+        if (manual) {
+          showToast('اینترنت وصل نیست؛ نسخهٔ آفلاین استفاده می‌شود.', 2600);
+          self.setStatus('', 'اینترنت وصل نیست. اپ آفلاین کار می‌کند؛ هر وقت اینترنت آمد دوباره امتحان کن.');
+        }
+        return Promise.resolve(false);
+      }
+      self.checking = true;
+      if (manual) { self.setBusy(true); self.setStatus('', 'در حال بررسی درس‌های تازه…'); }
+      var bases = [CONTENT_MANIFEST_URL];
+      if (CONTENT_MANIFEST_FALLBACK_URL && CONTENT_MANIFEST_FALLBACK_URL !== CONTENT_MANIFEST_URL) bases.push(CONTENT_MANIFEST_FALLBACK_URL);
+      function tryFetchManifest(i) {
+        var base = bases[i];
+        var bust = (base.indexOf('?') >= 0 ? '&' : '?') + 't=' + Date.now();
+        return fetch(base + bust, { cache: 'no-store', mode: 'cors' }).then(function (r) {
+          if (!r.ok) throw new Error('HTTP ' + r.status);
+          return r.json().then(function (j) { return { base: base, remote: j }; });
+        }).catch(function (err) {
+          if (i + 1 < bases.length) return tryFetchManifest(i + 1);
+          throw err;
+        });
+      }
+      self._checkPromise = tryFetchManifest(0).then(function (got) {
+        self.manifestBase = got.base;
+        var remote = got.remote;
+        try { localStorage.setItem(OTA_LAST_CHECK_KEY, String(Date.now())); } catch (e) { /* ignore */ }
+        var cur = Math.max(self.localVersion || 1, (self.meta && self.meta.version) || 1);
+        if (remote && typeof remote.version === 'number' && remote.version > cur) {
+          return self.download(remote).then(function () {
+            self.localVersion = remote.version;
+            self.renderStats();
+            showToast('درس جدید اضافه شد! ✨', 4200);
+            self.showBanner('درس‌های تازه اضافه شد! نسخهٔ ' + faDigits(remote.version) + ' — برای دیدنش بزن.');
+            self.setStatus('ok', 'درس‌های تازه با موفقیت اضافه شد (نسخهٔ ' + faDigits(remote.version) + '). پیشرفت مرور تو دست‌نخورده است.');
+            return true;
+          });
+        }
+        if (manual) {
+          showToast('درس‌ها به‌روزند ✓', 2200);
+          self.setStatus('ok', 'همه‌چیز به‌روز است؛ آخرین نسخهٔ محتوا: ' + faDigits(cur) + '.');
+        }
+        return false;
+      }).catch(function (err) {
+        if (manual) {
+          showToast('به‌روزرسانی نشد؛ اتصال اینترنت را بررسی کن.', 2800);
+          self.setStatus('warn', 'اتصال به سرور درس‌ها برقرار نشد. نسخهٔ آفلاین اپ استفاده می‌شود.');
+        }
+        return false;
+      }).then(function (res) {
+        self.checking = false;
+        self._checkPromise = null;
+        self.setBusy(false);
+        self.renderStats();
+        return res;
+      });
+      return self._checkPromise;
+    },
+
+    download: function (remote) {
+      var self = this;
+      var prevSizes = (self.meta && self.meta.sizes) || {};
+      var remoteSizes = remote.sizes || {};
+      var fs = (typeof fetch === 'function') ? fetch : window.fetch;
+      return caches.open(OTA_CACHE).then(function (cache) {
+        var jobs = [];
+        function need(rel) {
+          if (!rel) return false;
+          var rs = remoteSizes[rel], ps = prevSizes[rel];
+          if (rs == null || ps == null) return true;
+          return rs !== ps;
+        }
+        function fetchPut(rel) {
+          var abs = self.abs(rel);
+          var url = abs + (abs.indexOf('?') >= 0 ? '&' : '?') + 'v=' + encodeURIComponent(remote.version);
+          return fs(url, { cache: 'no-store', mode: 'cors' }).then(function (r) {
+            if (!r.ok) throw new Error('HTTP ' + r.status);
+            return r.blob();
+          }).then(function (blob) {
+            return cache.put(abs, new Response(blob, {
+              status: 200,
+              headers: { 'Content-Type': otaContentType(rel), 'X-Content-Version': String(remote.version) }
+            }));
+          });
+        }
+        /* فایل‌های متنی کوچک هر بار تازه می‌شوند؛ صداها فقط اگر حجمشان عوض شده باشد */
+        if (remote.wordsUrl) jobs.push(fetchPut(remote.wordsUrl));
+        if (remote.audioMapUrl) jobs.push(fetchPut(remote.audioMapUrl));
+        if (remote.nosratLessonsUrl) jobs.push(fetchPut(remote.nosratLessonsUrl));
+        if (remote.audioUrl && need(remote.audioUrl)) jobs.push(fetchPut(remote.audioUrl));
+        var list = remote.lessons || [];
+        for (var i = 0; i < list.length; i++) {
+          if (list[i] && list[i].file && need(list[i].file)) jobs.push(fetchPut(list[i].file));
+        }
+        return Promise.all(jobs).then(function () {
+          var sizes = {};
+          for (var k in remoteSizes) sizes[k] = remoteSizes[k];
+          self.meta = {
+            version: remote.version,
+            updatedAt: remote.updatedAt || '',
+            manifest: remote,
+            manifestBase: self.manifestBase,
+            sizes: sizes,
+            savedAt: Date.now()
+          };
+          writeJSON(OTA_META_KEY, self.meta);
+          return self.restoreFromCache(self.meta);
+        });
+      });
+    },
+
+    setBusy: function (on) {
+      var b = $('updBtn');
+      if (!b) return;
+      b.disabled = !!on;
+      b.classList.toggle('busy', !!on);
+    },
+    setStatus: function (cls, text) {
+      var el = $('updStatus');
+      if (!el) return;
+      el.className = 'upd-status' + (cls ? ' ' + cls : '');
+      el.textContent = text;
+    },
+    showBanner: function (text) {
+      var b = $('updateBanner');
+      if (!b) return;
+      var t = $('updateBannerText');
+      if (t) t.textContent = text;
+      b.hidden = false;
+      if (OTA_BANER_TIMER) clearTimeout(OTA_BANER_TIMER);
+      OTA_BANER_TIMER = setTimeout(function () { b.hidden = true; }, 15000);
+    },
+    hideBanner: function () {
+      var b = $('updateBanner');
+      if (b) b.hidden = true;
+      if (OTA_BANER_TIMER) { clearTimeout(OTA_BANER_TIMER); OTA_BANER_TIMER = null; }
+    },
+    renderStats: function () {
+      var self = this;
+      var meta = self.meta && self.meta.manifest ? self.meta : null;
+      var ver = Math.max(self.localVersion || 1, (meta && meta.version) || 1);
+      var uv = $('updVersion');
+      if (uv) {
+        uv.textContent = 'نسخهٔ محتوا: ' + faDigits(ver) +
+          (meta && meta.updatedAt ? ' · ' + faDate(String(meta.updatedAt).slice(0, 10)) : ' · نسخهٔ همراه اپ');
+      }
+      var uc = $('updChecked');
+      if (uc) {
+        var last = null;
+        try { last = parseInt(localStorage.getItem(OTA_LAST_CHECK_KEY) || '', 10); } catch (e) { last = null; }
+        uc.textContent = 'آخرین بررسی: ' + (last ? faDateTime(last) : 'هنوز بررسی نشده');
+      }
+    },
+    state: function () { return this.localVersion; }
+  };
+
+  function wireExtras() {
+    var tb = $('themeBtn');
+    if (tb) tb.addEventListener('click', cycleTheme);
+    if (mqDark) {
+      try {
+        if (mqDark.addEventListener) mqDark.addEventListener('change', applyTheme);
+        else if (mqDark.addListener) mqDark.addListener(applyTheme);
+      } catch (e) { /* ignore */ }
+    }
+    var ub = $('updBtn');
+    if (ub) ub.addEventListener('click', function () { OTA.check(true); });
+    var ubb = $('updateBannerBtn');
+    if (ubb) ubb.addEventListener('click', function () { OTA.hideBanner(); showTab('nosrat'); });
+    var ubc = $('updateBannerClose');
+    if (ubc) ubc.addEventListener('click', function () { OTA.hideBanner(); });
+    window.addEventListener('online', function () { setTimeout(function () { OTA.check(false); }, 800); });
+  }
+
+  /* ======================= init ======================= */
+  function init() {
+    applyTheme();
+    renderChips();
+    updateStudyMeta();
+    updateSearchClear();
+    Sound.init();
+    nsInit();
+    startSession();
+    showTab(ui.tab, true);
+    if (Speech.supported) {
+      Speech.refresh();
+      try { window.speechSynthesis.addEventListener('voiceschanged', function () { Speech.refresh(); }); }
+      catch (e) { try { window.speechSynthesis.onvoiceschanged = function () { Speech.refresh(); }; } catch (e2) { /* ignore */ } }
+      setTimeout(function () { Speech.refresh(); }, 900);
+    } else {
+      Speech.refresh();
+    }
+    updateTTSStatus();
+    Sound.applyChip();
+    wireExtras();
+    OTA.init();
+  }
+  init();
+})();
+
+</script>
+</body>
+</html>

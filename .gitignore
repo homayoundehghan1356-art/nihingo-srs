@@ -1,0 +1,10 @@
+# خروجی‌های ساخت اندروید
+nihongo-apk/.gradle/
+nihongo-apk/build/
+nihongo-apk/app/build/
+nihongo-apk/local.properties
+nihongo-apk/.idea/
+*.iml
+.DS_Store
+__pycache__/
+*.pyc

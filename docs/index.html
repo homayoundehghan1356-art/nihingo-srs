@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مرور ژاپنی — دانلود اپ</title>
+<style>
+  :root { --bg:#F5F1E8; --surface:#fff; --ink:#1A1E23; --ink2:#4B545E; --primary:#1F4E79; --primary2:#2F6FA6; --accent:#B93A2A; --line:rgba(26,30,35,.12); }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0D1218; --surface:#161D26; --ink:#EFEBE2; --ink2:#B4BEC9; --primary:#7FB3EC; --primary2:#9AC5F2; --accent:#F07E6B; --line:rgba(239,235,226,.14); } }
+  * { box-sizing: border-box; }
+  body { margin:0; min-height:100vh; font-family: system-ui, Tahoma, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg);
+         background-image: radial-gradient(900px 480px at 85% -5%, rgba(46,108,160,.12), transparent 60%), radial-gradient(700px 420px at 5% 10%, rgba(185,58,42,.08), transparent 60%);
+         display:flex; align-items:center; justify-content:center; padding:24px; line-height:1.8; }
+  .card { width:min(560px, 100%); background:var(--surface); border:1px solid var(--line); border-radius:28px; padding:28px 22px 24px; box-shadow:0 20px 44px -16px rgba(40,30,10,.28), 0 4px 12px rgba(40,30,10,.07); text-align:center; }
+  .mark { width:64px; height:64px; margin:0 auto 12px; border-radius:18px; display:grid; place-items:center; color:#fff; font-family: serif; font-size:32px; font-weight:700;
+          background:linear-gradient(145deg,#3373AA,#15375A); box-shadow:0 12px 24px -10px rgba(31,78,121,.7); }
+  h1 { margin:0 0 4px; font-size:24px; }
+  .sub { margin:0 0 18px; color:var(--ink2); font-size:14px; }
+  .btn { display:flex; align-items:center; justify-content:center; gap:8px; min-height:56px; border-radius:18px; font-weight:700; font-size:16px; text-decoration:none; transition:transform .12s; }
+  .btn:active { transform:translateY(2px); }
+  .btn.primary { background:linear-gradient(180deg, var(--primary2), var(--primary)); color:#fff; box-shadow:0 14px 26px -12px rgba(31,78,121,.75); margin-bottom:10px; }
+  @media (prefers-color-scheme: dark) { .btn.primary { color:#0B1520; } }
+  .btn.ghost { border:1.5px solid var(--line); color:var(--ink); background:transparent; }
+  .note { margin:16px 0 0; font-size:12.5px; color:var(--ink2); }
+  .note a { color:var(--primary); }
+  ul { text-align:right; padding-inline-start:20px; margin:12px 0 0; font-size:13px; color:var(--ink2); }
+  li { margin-bottom:4px; }
+</style>
+</head>
+<body>
+  <main class="card">
+    <div class="mark" aria-hidden="true">語</div>
+    <h1>مرور ژاپنی</h1>
+    <p class="sub">واژه‌نامهٔ دولینگو + دورهٔ صوتی نصرت — آفلاین و به‌روزرسانی خودکار</p>
+    <a class="btn primary" href="https://github.com/homayoundehghan1356-art/nihongo-srs/releases/download/apk-latest/nihongo-srs.apk">⬇ دانلود اپ اندروید (APK)</a>
+    <a class="btn ghost" href="./content/">باز کردن نسخهٔ وب</a>
+    <ul>
+      <li>۲۰۸ لغت واقعی دولینگو با هجی انگلیسی و صدای واقعی ژاپنی</li>
+      <li>۸ درس صوتی نصرت (حدود ۳۸ دقیقه) با مکث اضافه و سرعت قابل تنظیم</li>
+      <li>جعبه‌های لایتنر، آزمون چهارگزینه‌ای و جست‌وجوی لغت</li>
+      <li>هر بار که اپ باز شود، اگر اینترنت باشد درس‌ها و لغت‌های تازه خودکار اضافه می‌شوند</li>
+    </ul>
+    <p class="note">صفحهٔ Releases: <a href="https://github.com/homayoundehghan1356-art/nihongo-srs/releases">github.com/homayoundehghan1356-art/nihongo-srs/releases</a><br>
+    فایل به‌روزرسانی محتوا: <a href="./content/manifest.json">content/manifest.json</a></p>
+  </main>
+</body>
+</html>
